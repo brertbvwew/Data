@@ -1229,7 +1229,8 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-11-15T11:12:04.287Z"
+      "lastActiveAt": "2026-11-15T11:12:04.287Z",
+      "cratesOpened": 0
     },
     {
       "id": "4af91c0e-bc0b-45c8-9c22-f2e74386de76",
@@ -1270,7 +1271,8 @@
         "profileArt": null
       },
       "lastActiveAt": "2026-11-22T14:13:34.788Z",
-      "lastLoginAt": "2026-11-22T14:13:34.788Z"
+      "lastLoginAt": "2026-11-22T14:13:34.788Z",
+      "cratesOpened": 0
     },
     {
       "id": "3dd2cbcb-7e18-425c-ab30-264223146e81",
@@ -1311,7 +1313,8 @@
         "profileArt": null
       },
       "lastActiveAt": "2026-11-25T06:21:20.258Z",
-      "lastLoginAt": "2026-11-25T06:21:20.258Z"
+      "lastLoginAt": "2026-11-25T06:21:20.258Z",
+      "cratesOpened": 0
     },
     {
       "id": "2716ff57-272e-4e83-8eff-dd813cd5c875",
@@ -1351,7 +1354,8 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-11-27T13:54:45.757Z"
+      "lastActiveAt": "2026-11-27T13:54:45.757Z",
+      "cratesOpened": 0
     }
   ],
   "transactions": [],
@@ -1419,14 +1423,7 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [
-    {
-      "type": "new_user",
-      "username": "Disrespect",
-      "referredBy": null,
-      "ts": "2026-11-27T13:54:40.245Z"
-    }
-  ],
+  "activity_logs": [],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3323,7 +3320,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-11-28T02:43:14.811Z"
+    "snapshotAt": "2026-12-01T06:40:02.132Z"
   },
   "leaderboard": [
     {
