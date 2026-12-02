@@ -431,8 +431,8 @@
       },
       "rewardCoins": 0,
       "cratesOpened": 0,
-      "lastLoginAt": "2026-12-01T14:31:11.514Z",
-      "lastActiveAt": "2026-12-01T14:31:11.514Z"
+      "lastLoginAt": "2026-12-01T18:03:20.634Z",
+      "lastActiveAt": "2026-12-01T18:03:20.634Z"
     },
     {
       "id": "d026db98-fc90-4a31-9b16-d9f19f412f2f",
@@ -3190,7 +3190,7 @@
     "jackpot": 0,
     "drawNumber": 2,
     "lastWinner": "匚尺乇卂ㄒㄖ尺",
-    "lastDrawAt": "2026-12-01T06:40:59.626Z",
+    "lastDrawAt": "2026-12-02T00:00:01.740Z",
     "lastDraw": {
       "drawNumber": 1,
       "winner": "匚尺乇卂ㄒㄖ尺",
@@ -3322,7 +3322,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-01T17:40:02.680Z"
+    "snapshotAt": "2026-12-02T04:40:02.670Z"
   },
   "leaderboard": [
     {
