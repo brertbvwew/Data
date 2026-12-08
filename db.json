@@ -39,8 +39,8 @@
       },
       "cratesOpened": 0,
       "lastCoinPurchaseAt": "2026-10-08T12:27:31.647Z",
-      "lastActiveAt": "2026-12-01T14:28:00.948Z",
-      "lastLoginAt": "2026-12-01T14:28:00.948Z",
+      "lastActiveAt": "2026-12-08T06:39:18.729Z",
+      "lastLoginAt": "2026-12-08T06:39:18.729Z",
       "betaTestingOptInAt": "2026-11-06T13:45:56.444Z",
       "betaTestingOptIn": true,
       "updatedAt": "2026-11-06T13:45:56.444Z"
@@ -3322,7 +3322,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-08T03:40:02.603Z"
+    "snapshotAt": "2026-12-08T14:40:02.166Z"
   },
   "leaderboard": [
     {
