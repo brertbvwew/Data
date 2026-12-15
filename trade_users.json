@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "90e8c140-f575-4753-950e-f4555280afba",
+      "name": "Administrator",
+      "username": "admin",
+      "email": "admin@admin.com",
+      "password": "$#67g8S2y",
+      "role": "admin",
+      "approved": true,
+      "broker": "",
+      "brokerUsername": "",
+      "brokerPassword": "",
+      "terminalName": "",
+      "createdAt": "2026-12-15T12:26:03.200Z",
+      "linking_code": null,
+      "code_expires_at": null,
+      "code_used": false,
+      "device_token": null,
+      "ads_watched": 0,
+      "brokerAccountType": "live",
+      "bot_access_expires_at": null,
+      "bot_access_started_at": null,
+      "last_ad_watched_at": null
+    }
+  ],
+  "payments": [],
+  "_backup": {
+    "version": 1,
+    "updatedAt": "2026-12-15T12:26:03.202Z"
+  }
+}
