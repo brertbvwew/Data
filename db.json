@@ -39,8 +39,8 @@
       },
       "cratesOpened": 0,
       "lastCoinPurchaseAt": "2026-10-08T12:27:31.647Z",
-      "lastActiveAt": "2026-12-13T13:54:43.132Z",
-      "lastLoginAt": "2026-12-13T13:54:43.132Z",
+      "lastActiveAt": "2026-12-15T06:53:29.532Z",
+      "lastLoginAt": "2026-12-15T06:53:29.532Z",
       "betaTestingOptInAt": "2026-11-06T13:45:56.444Z",
       "betaTestingOptIn": true,
       "updatedAt": "2026-11-06T13:45:56.444Z"
@@ -1356,8 +1356,9 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-11-27T13:54:45.757Z",
-      "cratesOpened": 0
+      "lastActiveAt": "2026-12-15T11:56:17.018Z",
+      "cratesOpened": 0,
+      "lastLoginAt": "2026-12-15T11:56:17.018Z"
     }
   ],
   "transactions": [],
@@ -1422,6 +1423,21 @@
       "buyCoinsUsed": 0,
       "status": "pending",
       "createdAt": "2026-10-30T02:25:19.972Z"
+    },
+    {
+      "id": "COIN-DE3D7188",
+      "reference": "CR-DISRESPECT-COIN-DE3D7188-250000",
+      "userId": "2716ff57-272e-4e83-8eff-dd813cd5c875",
+      "username": "Disrespect",
+      "email": "mamachinedu67@gmail.com",
+      "coins": 250000,
+      "baseAmount": 45,
+      "discountAmount": 0,
+      "amount": 45,
+      "currency": "ZAR",
+      "buyCoinsUsed": 0,
+      "status": "pending",
+      "createdAt": "2026-12-15T12:15:00.400Z"
     }
   ],
   "withdrawal_requests": [],
@@ -3322,7 +3338,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-15T05:46:10.980Z"
+    "snapshotAt": "2026-12-15T16:46:11.071Z"
   },
   "leaderboard": [
     {
