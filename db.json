@@ -897,10 +897,10 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-10-31T19:07:37.919Z",
+      "lastActiveAt": "2026-12-17T14:27:14.879Z",
       "rewardCoins": 0,
       "cratesOpened": 0,
-      "lastLoginAt": "2026-10-31T19:07:37.919Z"
+      "lastLoginAt": "2026-12-17T14:27:14.879Z"
     },
     {
       "id": "b45a3976-18da-4ab6-ae48-1b098006d3fd",
@@ -1107,8 +1107,9 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-10-29T13:15:19.219Z",
-      "cratesOpened": 0
+      "lastActiveAt": "2026-12-17T20:08:33.821Z",
+      "cratesOpened": 0,
+      "lastLoginAt": "2026-12-17T20:08:33.821Z"
     },
     {
       "id": "8c50e773-6777-4700-afe1-650258de301a",
@@ -1447,6 +1448,12 @@
       "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
       "username": "1",
       "ts": "2026-12-17T09:59:11.141Z"
+    },
+    {
+      "type": "reseller_registered",
+      "userId": "fa18399c-10d6-4b30-8783-a9549e5f475c",
+      "username": "demo",
+      "ts": "2026-12-17T10:36:28.156Z"
     }
   ],
   "rewards": [
@@ -3299,10 +3306,49 @@
       "lifetimeEarningsCents": 0,
       "completedSales": 0,
       "registeredAt": "2026-12-17T09:59:11.136Z"
+    },
+    {
+      "userId": "fa18399c-10d6-4b30-8783-a9549e5f475c",
+      "username": "demo",
+      "earnedBalanceCents": 0,
+      "lifetimeEarningsCents": 0,
+      "completedSales": 0,
+      "registeredAt": "2026-12-17T10:36:28.150Z"
     }
   ],
   "reseller_orders": [],
-  "reseller_payment_links": [],
+  "reseller_payment_links": [
+    {
+      "id": "reseller_payment_7be7955e-5cbe-4fd3-b15c-406d9b406636",
+      "userId": "fa18399c-10d6-4b30-8783-a9549e5f475c",
+      "username": "demo",
+      "resellerEmail": "demo@gmail.com",
+      "productId": "instagram",
+      "productName": "Instagram Package",
+      "reference": "ORDER-1042",
+      "amountCents": 30000,
+      "commissionCents": 2500,
+      "sharePath": "/resellers?reseller=fa18399c-10d6-4b30-8783-a9549e5f475c&product=instagram&reference=ORDER-1042&payment=reseller_payment_7be7955e-5cbe-4fd3-b15c-406d9b406636",
+      "checkoutUrl": "https://pay.yoco.com/ol-orders?amount=300.00&currency=ZAR&reference=ORDER-1042&email=demo%40gmail.com",
+      "status": "pending",
+      "createdAt": "2026-12-17T10:37:18.170Z"
+    },
+    {
+      "id": "reseller_payment_45636fbb-1d5f-4a2c-9a70-045d02e64471",
+      "userId": "fa18399c-10d6-4b30-8783-a9549e5f475c",
+      "username": "demo",
+      "resellerEmail": "demo@gmail.com",
+      "productId": "instagram",
+      "productName": "Instagram Package",
+      "reference": "ORDER-1042",
+      "amountCents": 30000,
+      "commissionCents": 2500,
+      "sharePath": "/resellers?reseller=fa18399c-10d6-4b30-8783-a9549e5f475c&product=instagram&reference=ORDER-1042&payment=reseller_payment_45636fbb-1d5f-4a2c-9a70-045d02e64471",
+      "checkoutUrl": "https://pay.yoco.com/ol-orders?amount=300.00&currency=ZAR&reference=ORDER-1042&email=demo%40gmail.com",
+      "status": "pending",
+      "createdAt": "2026-12-17T10:37:53.438Z"
+    }
+  ],
   "reseller_withdrawals": [],
   "site_settings": {
     "theme": "black-qled",
@@ -3358,7 +3404,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-17T09:59:54.640Z"
+    "snapshotAt": "2026-12-17T20:57:17.262Z"
   },
   "leaderboard": [
     {
