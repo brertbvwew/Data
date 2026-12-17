@@ -80,10 +80,10 @@
       "code_expires_at": "2026-12-17T14:02:50.365Z",
       "code_used": false,
       "device_token": "4983782c51f9850e74db1f41d8020228947493015e4063cca54d4a6e87be2298",
-      "ads_watched": 1,
+      "ads_watched": 2,
       "bot_access_expires_at": null,
       "bot_access_started_at": null,
-      "last_ad_watched_at": "2026-12-17T11:14:51.497Z",
+      "last_ad_watched_at": "2026-12-17T11:17:53.905Z",
       "password": "re!0iZor3X",
       "createdAt": "2026-12-17T10:58:59.173Z"
     }
@@ -91,6 +91,6 @@
   "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-17T11:16:26.797Z"
+    "updatedAt": "2026-12-17T11:21:15.107Z"
   }
 }
