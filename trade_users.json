@@ -44,22 +44,53 @@
         4,
         5
       ],
-      "linking_code": "ZHL-5WA",
-      "code_expires_at": "2026-12-17T09:39:42.318Z",
+      "linking_code": null,
+      "code_expires_at": null,
       "code_used": false,
-      "device_token": "0e46a09ffb4f282f57102deeb637c081bf28a9d2c638676b8fb2c6fc42ea4eb2",
-      "ads_watched": 14,
-      "bot_access_expires_at": null,
-      "bot_access_started_at": null,
-      "last_ad_watched_at": null,
+      "device_token": "f1c10f0d7fa8119adca98aacebb55aba51c50a904c36996c8209c92d0eb1ea09",
+      "ads_watched": 15,
+      "bot_access_expires_at": "2026-12-18T08:35:00.367Z",
+      "bot_access_started_at": "2026-12-17T08:35:00.367Z",
+      "last_ad_watched_at": "2026-12-17T08:34:17.816Z",
       "password": "test12345",
       "createdAt": "2026-12-17T06:37:44.627Z",
       "botLinked": false
+    },
+    {
+      "id": "fdd9f165-01d1-4a11-ab6c-e3a8e54728ce",
+      "name": "Rain",
+      "username": "raingoku",
+      "email": "raingoku24@gmail.com",
+      "role": "user",
+      "approved": false,
+      "broker": "EXNESS",
+      "brokerServer": "Exness-MT5Trial9",
+      "brokerUsername": "Nickname",
+      "brokerPassword": "492013899",
+      "brokerAccountType": "demo",
+      "terminalName": "King",
+      "botScheduleDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "linking_code": "J3J-9XA",
+      "code_expires_at": "2026-12-17T14:02:50.365Z",
+      "code_used": false,
+      "device_token": "24cb05d18aaf3aed23c71a9d9e4260325a26f305f58bd675cb13a2e115a4c760",
+      "ads_watched": 0,
+      "bot_access_expires_at": null,
+      "bot_access_started_at": null,
+      "last_ad_watched_at": null,
+      "password": "re!0iZor3X",
+      "createdAt": "2026-12-17T10:58:59.173Z"
     }
   ],
   "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-17T07:10:33.256Z"
+    "updatedAt": "2026-12-17T11:12:21.604Z"
   }
 }
