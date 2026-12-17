@@ -57,19 +57,9 @@
       "botLinked": false
     }
   ],
-  "payments": [
-    {
-      "id": "9c6813a1-d65c-46c1-8de6-0625ac7018a0",
-      "userId": "231ae979-ffea-4b95-a095-f627605fa3cb",
-      "plan": "weekly",
-      "reference": "R25-JNFKQM",
-      "status": "paid",
-      "submittedAt": "2026-12-17T06:42:24.840Z",
-      "paidAt": "2026-12-17T06:42:47.845Z"
-    }
-  ],
+  "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-17T06:53:00.918Z"
+    "updatedAt": "2026-12-17T07:10:33.256Z"
   }
 }
