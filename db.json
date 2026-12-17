@@ -39,8 +39,8 @@
       },
       "cratesOpened": 0,
       "lastCoinPurchaseAt": "2026-10-08T12:27:31.647Z",
-      "lastActiveAt": "2026-12-15T06:53:29.532Z",
-      "lastLoginAt": "2026-12-15T06:53:29.532Z",
+      "lastActiveAt": "2026-12-17T09:59:30.760Z",
+      "lastLoginAt": "2026-12-17T09:59:30.760Z",
       "betaTestingOptInAt": "2026-11-06T13:45:56.444Z",
       "betaTestingOptIn": true,
       "updatedAt": "2026-11-06T13:45:56.444Z"
@@ -305,8 +305,8 @@
         "profileArt": null
       },
       "cratesOpened": 0,
-      "lastLoginAt": "2026-12-01T12:59:03.590Z",
-      "lastActiveAt": "2026-12-01T12:59:03.590Z",
+      "lastLoginAt": "2026-12-17T09:59:03.517Z",
+      "lastActiveAt": "2026-12-17T09:59:03.517Z",
       "botLoginKeyHash": "f2cc7db3e002aed9d824cae5379511ccce53d2606140afe7fb15644dcb1e6023",
       "botLoginKeyExpiresAt": "2026-12-01T23:58:34.754Z",
       "banExpiresAt": null,
@@ -1441,7 +1441,14 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [],
+  "activity_logs": [
+    {
+      "type": "reseller_registered",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "ts": "2026-12-17T09:59:11.141Z"
+    }
+  ],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3284,12 +3291,21 @@
   "user_games": [],
   "sponsorships": [],
   "social_posts": [],
-  "reseller_profiles": [],
+  "reseller_profiles": [
+    {
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "earnedBalanceCents": 0,
+      "lifetimeEarningsCents": 0,
+      "completedSales": 0,
+      "registeredAt": "2026-12-17T09:59:11.136Z"
+    }
+  ],
   "reseller_orders": [],
   "reseller_payment_links": [],
   "reseller_withdrawals": [],
   "site_settings": {
-    "theme": "cosmo",
+    "theme": "black-qled",
     "appAvatarUrl": "",
     "appName": "Hyperion",
     "appDescription": "",
@@ -3342,7 +3358,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-17T09:57:17.570Z"
+    "snapshotAt": "2026-12-17T09:59:54.640Z"
   },
   "leaderboard": [
     {
@@ -4792,6 +4808,13 @@
       "userId": "2716ff57-272e-4e83-8eff-dd813cd5c875",
       "username": "Disrespect",
       "referredBy": null
+    },
+    {
+      "id": "admin_site_theme_updated_1797501580785",
+      "type": "admin_site_theme_updated",
+      "timestamp": "2026-12-17T09:59:40.785Z",
+      "adminId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
+      "theme": "black-qled"
     }
   ]
 }
