@@ -21,12 +21,55 @@
       "brokerAccountType": "live",
       "bot_access_expires_at": null,
       "bot_access_started_at": null,
-      "last_ad_watched_at": null
+      "last_ad_watched_at": null,
+      "brokerServer": ""
+    },
+    {
+      "id": "231ae979-ffea-4b95-a095-f627605fa3cb",
+      "name": "test",
+      "username": "test",
+      "email": "test@gmail.com",
+      "role": "user",
+      "approved": false,
+      "broker": "XM-GLOBAL",
+      "brokerServer": "XMGlobal-MT5 9",
+      "brokerUsername": "336414665",
+      "brokerPassword": "W1Tvgxw6w_",
+      "brokerAccountType": "demo",
+      "terminalName": "test-bot",
+      "botScheduleDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "linking_code": "ZHL-5WA",
+      "code_expires_at": "2026-12-17T09:39:42.318Z",
+      "code_used": false,
+      "device_token": "0e46a09ffb4f282f57102deeb637c081bf28a9d2c638676b8fb2c6fc42ea4eb2",
+      "ads_watched": 0,
+      "bot_access_expires_at": null,
+      "bot_access_started_at": null,
+      "last_ad_watched_at": null,
+      "password": "test12345",
+      "createdAt": "2026-12-17T06:37:44.627Z",
+      "botLinked": false
     }
   ],
-  "payments": [],
+  "payments": [
+    {
+      "id": "9c6813a1-d65c-46c1-8de6-0625ac7018a0",
+      "userId": "231ae979-ffea-4b95-a095-f627605fa3cb",
+      "plan": "weekly",
+      "reference": "R25-JNFKQM",
+      "status": "paid",
+      "submittedAt": "2026-12-17T06:42:24.840Z",
+      "paidAt": "2026-12-17T06:42:47.845Z"
+    }
+  ],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-15T12:26:03.202Z"
+    "updatedAt": "2026-12-17T06:53:00.918Z"
   }
 }
