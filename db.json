@@ -1107,9 +1107,9 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-12-17T20:08:33.821Z",
+      "lastActiveAt": "2026-12-18T17:16:33.512Z",
       "cratesOpened": 0,
-      "lastLoginAt": "2026-12-17T20:08:33.821Z"
+      "lastLoginAt": "2026-12-18T17:16:33.512Z"
     },
     {
       "id": "8c50e773-6777-4700-afe1-650258de301a",
@@ -1442,20 +1442,7 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [
-    {
-      "type": "reseller_registered",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "username": "1",
-      "ts": "2026-12-17T09:59:11.141Z"
-    },
-    {
-      "type": "reseller_registered",
-      "userId": "fa18399c-10d6-4b30-8783-a9549e5f475c",
-      "username": "demo",
-      "ts": "2026-12-17T10:36:28.156Z"
-    }
-  ],
+  "activity_logs": [],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3404,7 +3391,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-18T07:57:17.375Z"
+    "snapshotAt": "2026-12-18T18:57:17.487Z"
   },
   "leaderboard": [
     {
