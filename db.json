@@ -3220,7 +3220,7 @@
     "jackpot": 0,
     "drawNumber": 2,
     "lastWinner": "匚尺乇卂ㄒㄖ尺",
-    "lastDrawAt": "2026-12-17T00:00:13.000Z",
+    "lastDrawAt": "2026-12-18T00:00:15.305Z",
     "lastDraw": {
       "drawNumber": 1,
       "winner": "匚尺乇卂ㄒㄖ尺",
@@ -3404,7 +3404,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-17T20:57:17.262Z"
+    "snapshotAt": "2026-12-18T07:57:17.375Z"
   },
   "leaderboard": [
     {
