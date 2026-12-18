@@ -84,13 +84,13 @@
       "bot_access_expires_at": null,
       "bot_access_started_at": null,
       "last_ad_watched_at": "2026-12-17T11:17:53.905Z",
-      "password": "kQpLmR",
+      "password": "kQpLmR1",
       "createdAt": "2026-12-17T10:58:59.173Z"
     }
   ],
   "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-18T05:51:24.170Z"
+    "updatedAt": "2026-12-18T17:19:26.605Z"
   }
 }
