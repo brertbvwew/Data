@@ -50,8 +50,8 @@
       "device_token": "f1c10f0d7fa8119adca98aacebb55aba51c50a904c36996c8209c92d0eb1ea09",
       "ads_watched": 15,
       "bot_access_expires_at": "2026-12-18T08:35:00.367Z",
-      "bot_access_started_at": "2026-12-17T08:35:00.367Z",
-      "last_ad_watched_at": "2026-12-17T08:34:17.816Z",
+      "bot_access_started_at": null,
+      "last_ad_watched_at": null,
       "password": "test12345",
       "createdAt": "2026-12-17T06:37:44.627Z",
       "botLinked": false
@@ -76,14 +76,14 @@
         4,
         5
       ],
-      "linking_code": "J3J-9XA",
-      "code_expires_at": "2026-12-17T14:02:50.365Z",
+      "linking_code": "U88-KCF",
+      "code_expires_at": "2026-12-19T11:56:40.649Z",
       "code_used": false,
-      "device_token": "4983782c51f9850e74db1f41d8020228947493015e4063cca54d4a6e87be2298",
-      "ads_watched": 2,
+      "device_token": "d3a102a9bd1d2bef21afd3e66c07878a851f28b16d25bdf6d351fa495b2a0e4a",
+      "ads_watched": 15,
       "bot_access_expires_at": null,
       "bot_access_started_at": null,
-      "last_ad_watched_at": "2026-12-17T11:17:53.905Z",
+      "last_ad_watched_at": "2026-12-19T09:06:49.724Z",
       "password": "kQpLmR1",
       "createdAt": "2026-12-17T10:58:59.173Z"
     }
@@ -91,6 +91,6 @@
   "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-18T17:51:59.687Z"
+    "updatedAt": "2026-12-19T12:05:27.558Z"
   }
 }
