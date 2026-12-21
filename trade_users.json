@@ -7,22 +7,23 @@
       "email": "admin@admin.com",
       "password": "$#67g8S2y",
       "role": "admin",
-      "approved": true,
-      "broker": "",
-      "brokerUsername": "",
-      "brokerPassword": "",
-      "terminalName": "",
+      "approved": false,
+      "broker": "EXNESS",
+      "brokerUsername": "23525",
+      "brokerPassword": "3253255",
+      "terminalName": "test",
       "createdAt": "2026-12-15T12:26:03.200Z",
       "linking_code": null,
       "code_expires_at": null,
       "code_used": false,
       "device_token": null,
       "ads_watched": 0,
-      "brokerAccountType": "live",
+      "brokerAccountType": "demo",
       "bot_access_expires_at": null,
       "bot_access_started_at": null,
       "last_ad_watched_at": null,
-      "brokerServer": ""
+      "brokerServer": "Exness-MT5Trial9",
+      "botLinked": false
     },
     {
       "id": "231ae979-ffea-4b95-a095-f627605fa3cb",
@@ -30,7 +31,7 @@
       "username": "test",
       "email": "test@gmail.com",
       "role": "user",
-      "approved": false,
+      "approved": true,
       "broker": "XM-GLOBAL",
       "brokerServer": "XMGlobal-MT5 9",
       "brokerUsername": "336414665",
@@ -62,11 +63,11 @@
       "username": "raingoku",
       "email": "raingoku24@gmail.com",
       "role": "user",
-      "approved": false,
+      "approved": true,
       "broker": "EXNESS",
       "brokerServer": "Exness-MT5Trial9",
-      "brokerUsername": "Nickname",
-      "brokerPassword": "492013899",
+      "brokerUsername": "492013899",
+      "brokerPassword": "@Raingoku24",
       "brokerAccountType": "demo",
       "terminalName": "King",
       "botScheduleDays": [
@@ -83,14 +84,15 @@
       "ads_watched": 15,
       "bot_access_expires_at": null,
       "bot_access_started_at": null,
-      "last_ad_watched_at": "2026-12-19T09:06:49.724Z",
+      "last_ad_watched_at": null,
       "password": "kQpLmR1",
-      "createdAt": "2026-12-17T10:58:59.173Z"
+      "createdAt": "2026-12-17T10:58:59.173Z",
+      "botLinked": false
     }
   ],
   "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-19T16:15:19.508Z"
+    "updatedAt": "2026-12-21T08:26:57.977Z"
   }
 }
