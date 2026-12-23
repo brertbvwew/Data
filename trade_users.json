@@ -88,11 +88,42 @@
       "password": "kQpLmR1",
       "createdAt": "2026-12-17T10:58:59.173Z",
       "botLinked": false
+    },
+    {
+      "id": "13a5ce2d-e4e1-4dad-a4a1-6fb4d8e047c9",
+      "name": "Joshuatraderexpert",
+      "username": "expert27",
+      "email": "joshuatraderexpert@gmail.com",
+      "role": "user",
+      "approved": false,
+      "broker": "EXNESS",
+      "brokerServer": "Exness-MT5Trial9",
+      "brokerUsername": "Expert27",
+      "brokerPassword": "Joshua256$",
+      "brokerAccountType": "demo",
+      "terminalName": "Kopa6",
+      "botScheduleDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "linking_code": null,
+      "code_expires_at": null,
+      "code_used": false,
+      "device_token": null,
+      "ads_watched": 0,
+      "bot_access_expires_at": null,
+      "bot_access_started_at": null,
+      "last_ad_watched_at": null,
+      "password": "Joshua256$",
+      "createdAt": "2026-12-23T13:41:01.849Z"
     }
   ],
   "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-21T09:30:35.893Z"
+    "updatedAt": "2026-12-23T13:46:46.633Z"
   }
 }
