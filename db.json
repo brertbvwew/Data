@@ -1360,6 +1360,46 @@
       "lastActiveAt": "2026-12-15T11:56:17.018Z",
       "cratesOpened": 0,
       "lastLoginAt": "2026-12-15T11:56:17.018Z"
+    },
+    {
+      "id": "aecc0672-e4c2-4314-8974-dc46ee8f432f",
+      "username": "Expert27",
+      "email": "joshuatraderexpert@gmail.com",
+      "password": "Joshua256$",
+      "passwordHash": null,
+      "role": "user",
+      "referralCode": "EXPE-TJTCZ",
+      "transferHash": "DO50GHO",
+      "coins": 0,
+      "tickets": 0,
+      "totalReferrals": 0,
+      "monthlyReferrals": 0,
+      "hasRedeemedReferral": false,
+      "totalSpins": 0,
+      "lastSpinAt": null,
+      "lastCoinPurchaseAt": null,
+      "trophies": 0,
+      "banned": false,
+      "createdAt": "2026-12-23T13:38:36.227Z",
+      "currentStreak": 0,
+      "longestStreak": 0,
+      "lastClaimDate": null,
+      "gamesPlayed": 0,
+      "gamesWon": 0,
+      "lifetimeCoinsEarned": 0,
+      "lifetimeCoinsSpent": 0,
+      "level": 1,
+      "xp": 0,
+      "rewardCoins": 0,
+      "cosmetics": {
+        "frames": [],
+        "profileArt": []
+      },
+      "equippedCosmetics": {
+        "frame": null,
+        "profileArt": null
+      },
+      "lastActiveAt": "2026-12-23T13:42:24.888Z"
     }
   ],
   "transactions": [],
@@ -1442,7 +1482,14 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [],
+  "activity_logs": [
+    {
+      "type": "new_user",
+      "username": "Expert27",
+      "referredBy": null,
+      "ts": "2026-12-23T13:38:36.309Z"
+    }
+  ],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3386,12 +3433,12 @@
     }
   ],
   "event_stats": {
-    "totalUsers": 32,
+    "totalUsers": 33,
     "totalTickets": 0,
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-23T08:57:17.894Z"
+    "snapshotAt": "2026-12-23T19:57:17.838Z"
   },
   "leaderboard": [
     {
@@ -4848,6 +4895,14 @@
       "timestamp": "2026-12-17T09:59:40.785Z",
       "adminId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
       "theme": "black-qled"
+    },
+    {
+      "id": "user_register_1798033116302",
+      "type": "user_register",
+      "timestamp": "2026-12-23T13:38:36.302Z",
+      "userId": "aecc0672-e4c2-4314-8974-dc46ee8f432f",
+      "username": "Expert27",
+      "referredBy": null
     }
   ]
 }
