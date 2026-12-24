@@ -1482,14 +1482,7 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [
-    {
-      "type": "new_user",
-      "username": "Expert27",
-      "referredBy": null,
-      "ts": "2026-12-23T13:38:36.309Z"
-    }
-  ],
+  "activity_logs": [],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3438,7 +3431,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-24T06:57:17.336Z"
+    "snapshotAt": "2026-12-24T17:57:17.802Z"
   },
   "leaderboard": [
     {
