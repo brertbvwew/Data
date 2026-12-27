@@ -1399,7 +1399,8 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-12-23T13:42:24.888Z"
+      "lastActiveAt": "2026-12-23T13:42:24.888Z",
+      "cratesOpened": 0
     }
   ],
   "transactions": [],
@@ -3431,7 +3432,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-27T00:57:17.480Z"
+    "snapshotAt": "2026-12-27T05:59:10.145Z"
   },
   "leaderboard": [
     {
