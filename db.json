@@ -39,7 +39,7 @@
       },
       "cratesOpened": 0,
       "lastCoinPurchaseAt": "2026-10-08T12:27:31.647Z",
-      "lastActiveAt": "2026-12-17T09:59:30.760Z",
+      "lastActiveAt": "2026-12-27T06:33:35.073Z",
       "lastLoginAt": "2026-12-17T09:59:30.760Z",
       "betaTestingOptInAt": "2026-11-06T13:45:56.444Z",
       "betaTestingOptIn": true,
@@ -275,7 +275,7 @@
       "role": "user",
       "referralCode": "1-GI1UX",
       "transferHash": "D0ASA08",
-      "coins": 339,
+      "coins": 439,
       "tickets": 0,
       "totalReferrals": 0,
       "monthlyReferrals": 0,
@@ -291,10 +291,10 @@
       "lastClaimDate": null,
       "gamesPlayed": 263,
       "gamesWon": 89,
-      "lifetimeCoinsEarned": 181544,
+      "lifetimeCoinsEarned": 181644,
       "lifetimeCoinsSpent": 69405,
       "level": 4,
-      "xp": 3282,
+      "xp": 3307,
       "rewardCoins": 1370,
       "cosmetics": {
         "frames": [],
@@ -305,10 +305,10 @@
         "profileArt": null
       },
       "cratesOpened": 0,
-      "lastLoginAt": "2026-12-26T18:31:27.517Z",
-      "lastActiveAt": "2026-12-26T18:31:27.517Z",
-      "botLoginKeyHash": "f2cc7db3e002aed9d824cae5379511ccce53d2606140afe7fb15644dcb1e6023",
-      "botLoginKeyExpiresAt": "2026-12-01T23:58:34.754Z",
+      "lastLoginAt": "2026-12-27T17:05:39.185Z",
+      "lastActiveAt": "2026-12-27T17:05:39.185Z",
+      "botLoginKeyHash": "f8dd5a5ded86a874fe2b807fb2c4f668cf1f7d5c683715c0e301f07b09e2c8eb",
+      "botLoginKeyExpiresAt": "2026-12-28T00:33:18.300Z",
       "banExpiresAt": null,
       "bannedBy": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772"
     },
@@ -1403,7 +1403,21 @@
       "cratesOpened": 0
     }
   ],
-  "transactions": [],
+  "transactions": [
+    {
+      "txId": "51ebf193-c304-47f2-855c-c11d4197f35b",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "CREDIT",
+      "currency": "coins",
+      "amount": 100,
+      "reason": "Daily Streak Bonus (Day 1)",
+      "referenceId": null,
+      "balanceBefore": 339,
+      "balanceAfter": 439,
+      "createdAt": "2026-12-27T17:09:18.835Z",
+      "recordedAt": "2026-12-27T17:09:18.838Z"
+    }
+  ],
   "coin_orders": [
     {
       "id": "COIN-F4378BF7",
@@ -1483,7 +1497,15 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [],
+  "activity_logs": [
+    {
+      "type": "daily_bonus",
+      "username": "1",
+      "coins": 100,
+      "streak": 1,
+      "ts": "2026-12-27T17:09:18.844Z"
+    }
+  ],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3191,8 +3213,8 @@
     {
       "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
       "streak": 1,
-      "lastClaimDate": "2026-11-06",
-      "lastClaimAt": "2026-11-06T17:59:39.942Z"
+      "lastClaimDate": "2026-12-27",
+      "lastClaimAt": "2026-12-27T17:09:18.814Z"
     },
     {
       "userId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
@@ -5839,10 +5861,10 @@
   "event_stats": {
     "totalUsers": 33,
     "totalTickets": 0,
-    "totalCoins": 79004,
+    "totalCoins": 79104,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-27T06:32:47.369Z"
+    "snapshotAt": "2026-12-27T17:32:47.323Z"
   },
   "leaderboard": [
     {
