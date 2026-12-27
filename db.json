@@ -3378,6 +3378,2416 @@
     }
   ],
   "reseller_withdrawals": [],
+  "collectible_economy": {
+    "schema_version": 1,
+    "catalog": {
+      "schema_version": "1.0.0",
+      "rarity_probabilities": {
+        "common": 0.6,
+        "rare": 0.25,
+        "epic": 0.1,
+        "legendary": 0.04,
+        "mythic": 0.01
+      },
+      "items": [
+        {
+          "id": "item_001",
+          "name": "Copper Jester",
+          "type": "character",
+          "coin-price": 100,
+          "description": "A nimble carnival trickster with copper bells.",
+          "image-url": "/static/sprites/sprite_01.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621608,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_01.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_002",
+          "name": "Neon Rookie",
+          "type": "character",
+          "coin-price": 100,
+          "description": "A bright-eyed arcade challenger in a glowing jacket.",
+          "image-url": "/static/sprites/sprite_02.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_02.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_003",
+          "name": "Pocket Knight",
+          "type": "character",
+          "coin-price": 100,
+          "description": "A tiny guardian carrying an oversized buckler.",
+          "image-url": "/static/sprites/sprite_03.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_03.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_004",
+          "name": "Lucky Fox",
+          "type": "creature",
+          "coin-price": 100,
+          "description": "A clever fox with a four-leaf charm.",
+          "image-url": "/static/sprites/sprite_04.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_04.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_005",
+          "name": "Dice Beetle",
+          "type": "creature",
+          "coin-price": 100,
+          "description": "A jewel-backed beetle marked with lucky pips.",
+          "image-url": "/static/sprites/sprite_05.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_05.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_006",
+          "name": "Paper Crown",
+          "type": "accessory",
+          "coin-price": 100,
+          "description": "A folded crown stamped with a tiny royal seal.",
+          "image-url": "/static/sprites/sprite_06.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_06.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_007",
+          "name": "Bronze Ace",
+          "type": "playing_card",
+          "coin-price": 100,
+          "description": "A sturdy ace card with a bronze filigree edge.",
+          "image-url": "/static/sprites/sprite_07.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_07.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_008",
+          "name": "Moonlit Seven",
+          "type": "playing_card",
+          "coin-price": 100,
+          "description": "A midnight-blue seven card with silver stars.",
+          "image-url": "/static/sprites/sprite_08.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_08.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_009",
+          "name": "Tin Rapier",
+          "type": "weapon",
+          "coin-price": 100,
+          "description": "A lightweight practice blade with a polished guard.",
+          "image-url": "/static/sprites/sprite_09.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_09.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_010",
+          "name": "Spark Wand",
+          "type": "weapon",
+          "coin-price": 100,
+          "description": "A simple wand that releases harmless golden sparks.",
+          "image-url": "/static/sprites/sprite_10.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_10.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_011",
+          "name": "Traveler Boots",
+          "type": "equipment",
+          "coin-price": 100,
+          "description": "Well-worn boots made for long dungeon walks.",
+          "image-url": "/static/sprites/sprite_11.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_11.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_012",
+          "name": "Patchwork Cape",
+          "type": "equipment",
+          "coin-price": 100,
+          "description": "A colourful cape sewn from lucky cloth scraps.",
+          "image-url": "/static/sprites/sprite_12.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_12.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_013",
+          "name": "Lucky Locket",
+          "type": "accessory",
+          "coin-price": 100,
+          "description": "A small heart-shaped locket with a clover inset.",
+          "image-url": "/static/sprites/sprite_13.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_13.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_014",
+          "name": "Coin Pouch",
+          "type": "treasure",
+          "coin-price": 100,
+          "description": "A soft pouch containing a few shining coins.",
+          "image-url": "/static/sprites/sprite_14.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_14.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_015",
+          "name": "Amber Flask",
+          "type": "treasure",
+          "coin-price": 100,
+          "description": "A sealed flask holding warm amber liquid.",
+          "image-url": "/static/sprites/sprite_15.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_15.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_016",
+          "name": "Clockwork Key",
+          "type": "mystical_object",
+          "coin-price": 100,
+          "description": "A brass key that ticks softly in your hand.",
+          "image-url": "/static/sprites/sprite_16.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_16.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_017",
+          "name": "Pocket Hourglass",
+          "type": "mystical_object",
+          "coin-price": 100,
+          "description": "A tiny glass timer filled with golden sand.",
+          "image-url": "/static/sprites/sprite_17.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_17.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_018",
+          "name": "Star Button",
+          "type": "accessory",
+          "coin-price": 100,
+          "description": "A polished button shaped like a little star.",
+          "image-url": "/static/sprites/sprite_18.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_18.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_019",
+          "name": "Ruby Marble",
+          "type": "treasure",
+          "coin-price": 100,
+          "description": "A glossy red marble with a bright inner glint.",
+          "image-url": "/static/sprites/sprite_19.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_19.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_020",
+          "name": "Prize Ribbon",
+          "type": "limited_collectible",
+          "coin-price": 100,
+          "description": "A cheerful ribbon from the beginner's festival.",
+          "image-url": "/static/sprites/sprite_20.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/rare_20.png",
+          "upgrade-rarity": "rare"
+        },
+        {
+          "id": "item_061",
+          "name": "Mint Mojo",
+          "type": "creature",
+          "coin-price": 100,
+          "description": "A cheerful mint-green cat made of candy and mischief, always leaving a faint sweet smell.",
+          "image-url": "/static/sprites/sprite_61.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_61.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_062",
+          "name": "Pebble Sage",
+          "type": "character",
+          "coin-price": 100,
+          "description": "A round stone scholar who speaks in riddles and rolls downhill when deep in thought.",
+          "image-url": "/static/sprites/sprite_62.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_62.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_063",
+          "name": "Dandelion Dice",
+          "type": "playing_card",
+          "coin-price": 100,
+          "description": "A fluffy seed head with six tiny pips that always lands on a readable number.",
+          "image-url": "/static/sprites/sprite_63.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_63.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_064",
+          "name": "Copper Kettle",
+          "type": "treasure",
+          "coin-price": 100,
+          "description": "A warm little kettle that hums softly whenever someone nearby is about to be lucky.",
+          "image-url": "/static/sprites/sprite_64.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_64.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_065",
+          "name": "Moth Antennae",
+          "type": "accessory",
+          "coin-price": 100,
+          "description": "A pair of soft antennae that pick up whispers from the next room.",
+          "image-url": "/static/sprites/sprite_65.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_65.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_021",
+          "name": "Sapphire Duelist",
+          "type": "character",
+          "coin-price": 450,
+          "description": "A poised duelist wearing sapphire-trimmed armour.",
+          "image-url": "/static/sprites/sprite_21.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.0069446,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_21.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_022",
+          "name": "Velvet Oracle",
+          "type": "character",
+          "coin-price": 450,
+          "description": "A masked seer whose cloak shimmers like velvet.",
+          "image-url": "/static/sprites/sprite_22.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_22.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_023",
+          "name": "Frostwing Owl",
+          "type": "creature",
+          "coin-price": 450,
+          "description": "A snow owl with crystalline feathers.",
+          "image-url": "/static/sprites/sprite_23.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_23.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_024",
+          "name": "Ember Lynx",
+          "type": "creature",
+          "coin-price": 450,
+          "description": "A swift lynx whose paws glow with ember light.",
+          "image-url": "/static/sprites/sprite_24.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_24.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_025",
+          "name": "Royal Joker",
+          "type": "playing_card",
+          "coin-price": 450,
+          "description": "A regal joker card framed in ornate gold.",
+          "image-url": "/static/sprites/sprite_25.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_25.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_026",
+          "name": "Cobalt Queen",
+          "type": "playing_card",
+          "coin-price": 450,
+          "description": "A queen card set with a deep-blue gem.",
+          "image-url": "/static/sprites/sprite_26.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_26.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_027",
+          "name": "Stormpiercer",
+          "type": "weapon",
+          "coin-price": 450,
+          "description": "A finely balanced spear etched with storm runes.",
+          "image-url": "/static/sprites/sprite_27.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_27.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_028",
+          "name": "Gilded Crossbow",
+          "type": "weapon",
+          "coin-price": 450,
+          "description": "A compact crossbow decorated with gold scrollwork.",
+          "image-url": "/static/sprites/sprite_28.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_28.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_029",
+          "name": "Prism Visor",
+          "type": "equipment",
+          "coin-price": 450,
+          "description": "A visor that refracts light into rainbow bands.",
+          "image-url": "/static/sprites/sprite_29.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_29.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_030",
+          "name": "Phoenix Brooch",
+          "type": "accessory",
+          "coin-price": 450,
+          "description": "A feather-shaped brooch with a warm orange glow.",
+          "image-url": "/static/sprites/sprite_30.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_30.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_031",
+          "name": "Astral Compass",
+          "type": "mystical_object",
+          "coin-price": 450,
+          "description": "A compass whose needle points toward hidden wonders.",
+          "image-url": "/static/sprites/sprite_31.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_31.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_032",
+          "name": "Vault Medallion",
+          "type": "treasure",
+          "coin-price": 450,
+          "description": "A heavy medallion bearing the mark of an old vault.",
+          "image-url": "/static/sprites/sprite_32.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_32.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_033",
+          "name": "Moonstone Ring",
+          "type": "accessory",
+          "coin-price": 450,
+          "description": "A silver ring holding a luminous moonstone.",
+          "image-url": "/static/sprites/sprite_33.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_33.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_034",
+          "name": "Festival Chest",
+          "type": "limited_collectible",
+          "coin-price": 450,
+          "description": "A decorated chest issued for a seasonal celebration.",
+          "image-url": "/static/sprites/sprite_34.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_34.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_035",
+          "name": "Whispering Dice",
+          "type": "mystery_item",
+          "coin-price": 450,
+          "description": "A pair of enchanted dice that hum when rolled.",
+          "image-url": "/static/sprites/sprite_35.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_35.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_066",
+          "name": "Cinder Moth",
+          "type": "creature",
+          "coin-price": 450,
+          "description": "A moth with ember-edged wings that leaves faint footprints of fire wherever it lands.",
+          "image-url": "/static/sprites/sprite_66.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_66.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_067",
+          "name": "Aether Duelist",
+          "type": "character",
+          "coin-price": 450,
+          "description": "A duelist who fights with a blade folded from starlight and refuses to draw twice.",
+          "image-url": "/static/sprites/sprite_67.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_67.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_068",
+          "name": "Obsidian Deck",
+          "type": "playing_card",
+          "coin-price": 450,
+          "description": "A volcanic-glass tarot deck whose shuffles slightly rewrite the future.",
+          "image-url": "/static/sprites/sprite_68.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_68.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_069",
+          "name": "Tidal Compass",
+          "type": "mystical_object",
+          "coin-price": 450,
+          "description": "A compass that points toward what you need, not what you want.",
+          "image-url": "/static/sprites/sprite_69.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_69.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_036",
+          "name": "Crimson Monarch",
+          "type": "character",
+          "coin-price": 1800,
+          "description": "A commanding champion in lacquered crimson armour.",
+          "image-url": "/static/sprites/sprite_36.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285724,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_36.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_037",
+          "name": "Quantum Ronin",
+          "type": "character",
+          "coin-price": 1800,
+          "description": "A futuristic wanderer with a luminous energy sash.",
+          "image-url": "/static/sprites/sprite_37.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_37.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_038",
+          "name": "Void Panther",
+          "type": "creature",
+          "coin-price": 1800,
+          "description": "A sleek panther traced with violet constellations.",
+          "image-url": "/static/sprites/sprite_38.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_38.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_039",
+          "name": "Solar Griffin",
+          "type": "creature",
+          "coin-price": 1800,
+          "description": "A proud griffin with radiant golden wings.",
+          "image-url": "/static/sprites/sprite_39.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_39.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_040",
+          "name": "Eclipse Tarot",
+          "type": "playing_card",
+          "coin-price": 1800,
+          "description": "A mystical card depicting a total celestial eclipse.",
+          "image-url": "/static/sprites/sprite_40.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/epic_40.png",
+          "upgrade-rarity": "epic"
+        },
+        {
+          "id": "item_041",
+          "name": "Dragon's Gambit",
+          "type": "playing_card",
+          "coin-price": 1800,
+          "description": "A rare game card illustrated with a coiled dragon.",
+          "image-url": "/static/sprites/sprite_41.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_41.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_042",
+          "name": "Riftblade",
+          "type": "weapon",
+          "coin-price": 1800,
+          "description": "A violet-edged blade that seems to split the air.",
+          "image-url": "/static/sprites/sprite_42.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_42.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_043",
+          "name": "Thunder Crown",
+          "type": "accessory",
+          "coin-price": 1800,
+          "description": "A crownlet crowned with tiny arcs of blue light.",
+          "image-url": "/static/sprites/sprite_43.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_43.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_044",
+          "name": "Leviathan Shield",
+          "type": "equipment",
+          "coin-price": 1800,
+          "description": "A broad shield embossed with an ancient sea beast.",
+          "image-url": "/static/sprites/sprite_44.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_44.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_045",
+          "name": "Starforged Gauntlet",
+          "type": "equipment",
+          "coin-price": 1800,
+          "description": "A plated gauntlet powered by a star crystal.",
+          "image-url": "/static/sprites/sprite_45.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_45.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_046",
+          "name": "Infinite Hourglass",
+          "type": "mystical_object",
+          "coin-price": 1800,
+          "description": "An ornate hourglass containing swirling stardust.",
+          "image-url": "/static/sprites/sprite_46.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_46.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_047",
+          "name": "Jackpot Reliquary",
+          "type": "jackpot_item",
+          "coin-price": 1800,
+          "description": "A sealed reliquary said to hold a spectacular prize.",
+          "image-url": "/static/sprites/sprite_47.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_47.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_070",
+          "name": "Nebula Raider",
+          "type": "character",
+          "coin-price": 1800,
+          "description": "A star-covered raider who sails between galaxies on a storm of light.",
+          "image-url": "/static/sprites/sprite_70.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_70.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_071",
+          "name": "Runewrought Bastion",
+          "type": "equipment",
+          "coin-price": 1800,
+          "description": "A floating fortress stone that raises a wall of runed light around its bearer.",
+          "image-url": "/static/sprites/sprite_71.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_71.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_072",
+          "name": "Chrono Hare",
+          "type": "creature",
+          "coin-price": 1800,
+          "description": "A rabbit that hops a few seconds ahead, leaving afterimages of where it will be.",
+          "image-url": "/static/sprites/sprite_72.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_72.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_073",
+          "name": "Lucky Constellation",
+          "type": "treasure",
+          "coin-price": 1800,
+          "description": "A small holdable constellation that rearranges itself around good fortune.",
+          "image-url": "/static/sprites/sprite_73.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_73.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_048",
+          "name": "Golden Phantom",
+          "type": "character",
+          "coin-price": 8000,
+          "description": "A mysterious golden phantom collectible wrapped in spectral light.",
+          "image-url": "/static/sprites/sprite_48.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210532,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_48.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_049",
+          "name": "Empress of Embers",
+          "type": "character",
+          "coin-price": 8000,
+          "description": "A radiant sovereign whose armour glows like living flame.",
+          "image-url": "/static/sprites/sprite_49.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_49.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_050",
+          "name": "Celestial Kirin",
+          "type": "creature",
+          "coin-price": 8000,
+          "description": "A mythical kirin with a mane of flowing starlight.",
+          "image-url": "/static/sprites/sprite_50.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_50.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_051",
+          "name": "Obsidian Dragon",
+          "type": "creature",
+          "coin-price": 8000,
+          "description": "An ancient dragon plated in polished volcanic glass.",
+          "image-url": "/static/sprites/sprite_51.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_51.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_052",
+          "name": "Crown of a Thousand Wins",
+          "type": "accessory",
+          "coin-price": 8000,
+          "description": "A magnificent crown set with brilliant multicoloured jewels.",
+          "image-url": "/static/sprites/sprite_52.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_52.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_053",
+          "name": "Aureate Excalibur",
+          "type": "weapon",
+          "coin-price": 8000,
+          "description": "A legendary golden sword etched with victory runes.",
+          "image-url": "/static/sprites/sprite_53.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_53.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_054",
+          "name": "Royal Vaultheart",
+          "type": "treasure",
+          "coin-price": 8000,
+          "description": "The fabled heart-shaped core of a royal treasure vault.",
+          "image-url": "/static/sprites/sprite_54.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_54.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_055",
+          "name": "Seven-Seven-Seven",
+          "type": "jackpot_item",
+          "coin-price": 8000,
+          "description": "A limited jackpot token bearing the lucky triple-seven mark.",
+          "image-url": "/static/sprites/sprite_55.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_55.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_074",
+          "name": "Solar Wyrm",
+          "type": "creature",
+          "coin-price": 8000,
+          "description": "A dragon of living sunlight that coils around the last light of the sun.",
+          "image-url": "/static/sprites/sprite_74.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_74.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_075",
+          "name": "Crown of Falling Stars",
+          "type": "accessory",
+          "coin-price": 8000,
+          "description": "A crown studded with captured stars that whispers the names of lucky winners.",
+          "image-url": "/static/sprites/sprite_75.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_75.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_076",
+          "name": "Abyssal Gatekeeper",
+          "type": "character",
+          "coin-price": 8000,
+          "description": "A towering guardian of the deep who trades in memories and quiet pressure.",
+          "image-url": "/static/sprites/sprite_76.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_76.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_077",
+          "name": "Horizon Breaker",
+          "type": "weapon",
+          "coin-price": 8000,
+          "description": "A greatsword that cuts the horizon itself, leaving a seam in the sky.",
+          "image-url": "/static/sprites/sprite_77.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_77.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_056",
+          "name": "Worldspinner",
+          "type": "mystical_object",
+          "coin-price": 50000,
+          "description": "A cosmic relic said to weave the paths of countless worlds.",
+          "image-url": "/static/sprites/sprite_56.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_56.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_057",
+          "name": "Nebula Sovereign",
+          "type": "character",
+          "coin-price": 50000,
+          "description": "An otherworldly champion crowned in living nebulae.",
+          "image-url": "/static/sprites/sprite_57.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_57.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_058",
+          "name": "Eternal Phoenix",
+          "type": "creature",
+          "coin-price": 50000,
+          "description": "A timeless phoenix reborn from prismatic cosmic fire.",
+          "image-url": "/static/sprites/sprite_58.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_58.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_059",
+          "name": "Primal Singularity",
+          "type": "mystery_item",
+          "coin-price": 50000,
+          "description": "A contained star-kernel surrounded by impossible geometry.",
+          "image-url": "/static/sprites/sprite_59.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_59.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_060",
+          "name": "The First Jackpot",
+          "type": "limited_collectible",
+          "coin-price": 50000,
+          "description": "The unique emblem of the legendary first jackpot.",
+          "image-url": "/static/sprites/sprite_60.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/legendary_60.png",
+          "upgrade-rarity": "legendary"
+        },
+        {
+          "id": "item_078",
+          "name": "Celestial Devastator",
+          "type": "character",
+          "coin-price": 50000,
+          "description": "A mythic champion bearing a banner of collapsing galaxies.",
+          "image-url": "/static/sprites/sprite_78.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_78.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_079",
+          "name": "Final Jackpot Engine",
+          "type": "jackpot_item",
+          "coin-price": 50000,
+          "description": "A mechanical jackpot that rolls the fate of the whole market each turn.",
+          "image-url": "/static/sprites/sprite_79.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_79.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_080",
+          "name": "The Last Card",
+          "type": "limited_collectible",
+          "coin-price": 50000,
+          "description": "The final card in every deck, blank until someone truly needs it.",
+          "image-url": "/static/sprites/sprite_80.png",
+          "rare-level": "mythic",
+          "level": 1,
+          "spawn-rate": 0.00125,
+          "spawn-weight": 1,
+          "upgraded-image-url": "/static/upgraded/mythic_80.png",
+          "upgrade-rarity": "mythic"
+        },
+        {
+          "id": "item_01_01",
+          "name": "Health Potion",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore 25 health.",
+          "image-url": "/static/consumbales/01_01_health-potion.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "heal",
+              "amount": 25
+            }
+          ]
+        },
+        {
+          "id": "item_01_02",
+          "name": "Healing Heart Elixir",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore 40 health.",
+          "image-url": "/static/consumbales/01_02_healing-heart-elixir.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "heal",
+              "amount": 40
+            }
+          ]
+        },
+        {
+          "id": "item_01_04",
+          "name": "Mana Potion",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore 25 mana.",
+          "image-url": "/static/consumbales/01_04_mana-potion.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "mana",
+              "amount": 25
+            }
+          ]
+        },
+        {
+          "id": "item_01_05",
+          "name": "Warding Flask",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Gain a small shield for 10 seconds.",
+          "image-url": "/static/consumbales/01_05_warding-flask.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "shield",
+              "amount": 30,
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "id": "item_01_06",
+          "name": "Arcane Crystal Flask",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Restore 40 mana.",
+          "image-url": "/static/consumbales/01_06_arcane-crystal-flask.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "mana",
+              "amount": 40
+            }
+          ]
+        },
+        {
+          "id": "item_01_07",
+          "name": "Venom Potion",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Apply poison for 5 seconds.",
+          "image-url": "/static/consumbales/01_07_venom-potion.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "poison",
+              "amount": 4,
+              "duration": 5,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_01_08",
+          "name": "Cursed Skull Potion",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Curse a target, reducing its power briefly.",
+          "image-url": "/static/consumbales/01_08_cursed-skull-potion.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "debuff",
+              "stat": "power",
+              "value": -15,
+              "duration": 10,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_01_09",
+          "name": "Nature Elixir",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Regenerate health slowly for 8 seconds.",
+          "image-url": "/static/consumbales/01_09_nature-elixir.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "regen",
+              "amount": 2,
+              "duration": 8
+            }
+          ]
+        },
+        {
+          "id": "item_02_01",
+          "name": "Vitality Potion",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Increase maximum health temporarily.",
+          "image-url": "/static/consumbales/02_01_vitality-potion.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "maxHealth",
+              "value": 20,
+              "duration": 30
+            }
+          ]
+        },
+        {
+          "id": "item_02_02",
+          "name": "Leaf Elixir",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Regenerate 3 health per second for 5 seconds.",
+          "image-url": "/static/consumbales/02_02_leaf-elixir.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "regen",
+              "amount": 3,
+              "duration": 5
+            }
+          ]
+        },
+        {
+          "id": "item_02_03",
+          "name": "Strength Tonic",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Increase attack power for 10 seconds.",
+          "image-url": "/static/consumbales/02_03_strength-tonic.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 15,
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "id": "item_02_04",
+          "name": "Swiftness Tonic",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Increase movement speed for 8 seconds.",
+          "image-url": "/static/consumbales/02_04_swiftness-tonic.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 15,
+              "duration": 8
+            }
+          ]
+        },
+        {
+          "id": "item_02_05",
+          "name": "Time Sand Potion",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Slow nearby enemies briefly.",
+          "image-url": "/static/consumbales/02_05_time-sand-potion.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "defense",
+              "value": 15,
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "id": "item_02_06",
+          "name": "Hourglass Elixir",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Pause a hazard for 3 seconds.",
+          "image-url": "/static/consumbales/02_06_hourglass-elixir.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "defense",
+              "value": 20,
+              "duration": 15
+            }
+          ]
+        },
+        {
+          "id": "item_02_07",
+          "name": "Deathmark Potion",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Mark a target to take bonus damage.",
+          "image-url": "/static/consumbales/02_07_deathmark-potion.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "debuff",
+              "stat": "damage_taken",
+              "value": 25,
+              "duration": 15,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_02_08",
+          "name": "Berserker Skull Potion",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Increase damage while lowering defence briefly.",
+          "image-url": "/static/consumbales/02_08_berserker-skull-potion.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 25,
+              "duration": 12
+            },
+            {
+              "kind": "debuff",
+              "stat": "defense",
+              "value": -10,
+              "duration": 12,
+              "target": "self"
+            }
+          ]
+        },
+        {
+          "id": "item_02_09",
+          "name": "Frost Potion",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Slow a target with frost.",
+          "image-url": "/static/consumbales/02_09_frost-potion.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "debuff",
+              "stat": "speed",
+              "value": -15,
+              "duration": 10,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_03_01",
+          "name": "Lightning Potion",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Gain a burst of lightning energy.",
+          "image-url": "/static/consumbales/03_01_lightning-potion.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 60,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_03_02",
+          "name": "Portal Potion",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Teleport a short distance.",
+          "image-url": "/static/consumbales/03_02_portal-potion.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 30,
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "id": "item_03_03",
+          "name": "Venom Skull Elixir",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Apply a stronger poison effect.",
+          "image-url": "/static/consumbales/03_03_venom-skull-elixir.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "poison",
+              "amount": 8,
+              "duration": 6,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_03_04",
+          "name": "Royal Crown Potion",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Gain a temporary leadership aura.",
+          "image-url": "/static/consumbales/03_04_royal-crown-potion.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 20,
+              "duration": 20
+            },
+            {
+              "kind": "buff",
+              "stat": "defense",
+              "value": 10,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "id": "item_03_05",
+          "name": "Starfire Potion",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Launch a burst of star energy.",
+          "image-url": "/static/consumbales/03_05_starfire-potion.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 80,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_03_06",
+          "name": "Celestial Star Potion",
+          "type": "consumable",
+          "coin-price": 8000,
+          "description": "Gain a powerful temporary blessing.",
+          "image-url": "/static/consumbales/03_06_celestial-star-potion.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "heal",
+              "amount": 50
+            },
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 40,
+              "duration": 30
+            },
+            {
+              "kind": "buff",
+              "stat": "defense",
+              "value": 20,
+              "duration": 30
+            }
+          ]
+        },
+        {
+          "id": "item_03_08",
+          "name": "Winged Star Elixir",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Gain a brief aerial dash.",
+          "image-url": "/static/consumbales/03_08_winged-star-elixir.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 40,
+              "duration": 12
+            }
+          ]
+        },
+        {
+          "id": "item_03_09",
+          "name": "Dragonfire Potion",
+          "type": "consumable",
+          "coin-price": 8000,
+          "description": "Breathe a cone of magical fire.",
+          "image-url": "/static/consumbales/03_09_dragonfire-potion.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 150,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_04_01",
+          "name": "Healing Scroll",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Restore 20 health to an ally.",
+          "image-url": "/static/consumbales/04_01_healing-scroll.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "heal",
+              "amount": 20
+            }
+          ]
+        },
+        {
+          "id": "item_04_02",
+          "name": "Lightning Scroll",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Call down a lightning strike.",
+          "image-url": "/static/consumbales/04_02_lightning-scroll.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 40,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_04_03",
+          "name": "Portal Scroll",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Create a short-lived portal.",
+          "image-url": "/static/consumbales/04_03_portal-scroll.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 20,
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "id": "item_04_04",
+          "name": "Verdant Scroll",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Create a healing patch.",
+          "image-url": "/static/consumbales/04_04_verdant-scroll.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "regen",
+              "amount": 4,
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "id": "item_04_05",
+          "name": "Blood Sigil Scroll",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Trade a little health for increased power.",
+          "image-url": "/static/consumbales/04_05_blood-sigil-scroll.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 30,
+              "duration": 15
+            },
+            {
+              "kind": "lose_health",
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "id": "item_04_06",
+          "name": "Arcane Spellbook",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Unlock a random arcane spell.",
+          "image-url": "/static/consumbales/04_06_arcane-spellbook.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "random_effect",
+              "choices": [
+                {
+                  "kind": "buff",
+                  "stat": "power",
+                  "value": 15,
+                  "duration": 15
+                },
+                {
+                  "kind": "mana",
+                  "amount": 30
+                },
+                {
+                  "kind": "heal",
+                  "amount": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_04_07",
+          "name": "Frost Spellbook",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Cast a freezing area spell.",
+          "image-url": "/static/consumbales/04_07_frost-spellbook.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 50,
+              "target": "enemy"
+            },
+            {
+              "kind": "debuff",
+              "stat": "speed",
+              "value": -20,
+              "duration": 10,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_04_08",
+          "name": "Nature Spellbook",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Summon protective vines.",
+          "image-url": "/static/consumbales/04_08_nature-spellbook.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "regen",
+              "amount": 5,
+              "duration": 8
+            }
+          ]
+        },
+        {
+          "id": "item_04_09",
+          "name": "Dragon Spellbook",
+          "type": "consumable",
+          "coin-price": 8000,
+          "description": "Unlock a powerful dragon spell.",
+          "image-url": "/static/consumbales/04_09_dragon-spellbook.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 60,
+              "duration": 30
+            }
+          ]
+        },
+        {
+          "id": "item_05_01",
+          "name": "Golden Treasure Chest",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Contains a random coin reward.",
+          "image-url": "/static/consumbales/05_01_golden-treasure-chest.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "random_gold",
+              "min": 50,
+              "max": 250
+            }
+          ]
+        },
+        {
+          "id": "item_05_03",
+          "name": "Coin Pouch",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Gain a small amount of coins.",
+          "image-url": "/static/consumbales/05_03_coin-pouch.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "gold",
+              "amount": 75
+            }
+          ]
+        },
+        {
+          "id": "item_05_04",
+          "name": "Ruby Pouch",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Gain a ruby crafting gem.",
+          "image-url": "/static/consumbales/05_04_ruby-pouch.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "resource",
+              "resource": "ruby",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "item_05_05",
+          "name": "Diamond Pouch",
+          "type": "consumable",
+          "coin-price": 8000,
+          "description": "Gain a rare diamond crafting gem.",
+          "image-url": "/static/consumbales/05_05_diamond-pouch.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "resource",
+              "resource": "diamond",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "item_05_08",
+          "name": "Emerald Pouch",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Gain emeralds for crafting.",
+          "image-url": "/static/consumbales/05_08_emerald-pouch.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "resource",
+              "resource": "emerald",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "item_05_09",
+          "name": "Gold Ingots",
+          "type": "consumable",
+          "coin-price": 450,
+          "description": "Gain gold crafting material.",
+          "image-url": "/static/consumbales/05_09_gold-ingots.png",
+          "rare-level": "rare",
+          "level": 1,
+          "spawn-rate": 0.00694444,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "resource",
+              "resource": "gold_ingot",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "item_06_01",
+          "name": "Roast Ham",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore a small amount of health.",
+          "image-url": "/static/consumbales/06_01_roast-ham.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "heal",
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "id": "item_06_04",
+          "name": "Cherry Cake",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore health and grant a brief morale boost.",
+          "image-url": "/static/consumbales/06_04_cherry-cake.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "heal",
+              "amount": 20
+            },
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 5,
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "id": "item_06_05",
+          "name": "Pink Cupcake",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore a little stamina.",
+          "image-url": "/static/consumbales/06_05_pink-cupcake.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "mana",
+              "amount": 20
+            }
+          ]
+        },
+        {
+          "id": "item_06_06",
+          "name": "Golden Foam Mug",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore stamina.",
+          "image-url": "/static/consumbales/06_06_golden-foam-mug.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "mana",
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "id": "item_06_07",
+          "name": "Lightning Energy Can",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Restore energy and briefly boost speed.",
+          "image-url": "/static/consumbales/06_07_lightning-energy-can.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "mana",
+              "amount": 25
+            },
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 10,
+              "duration": 8
+            }
+          ]
+        },
+        {
+          "id": "item_06_08",
+          "name": "Cursed Skull Orb",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Release a burst of shadow energy.",
+          "image-url": "/static/consumbales/06_08_cursed-skull-orb.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 70,
+              "target": "enemy"
+            }
+          ]
+        },
+        {
+          "id": "item_06_09",
+          "name": "Skull Relic Barrel",
+          "type": "consumable",
+          "coin-price": 100,
+          "description": "Open for a random cursed relic.",
+          "image-url": "/static/consumbales/06_09_skull-relic-barrel.png",
+          "rare-level": "common",
+          "level": 1,
+          "spawn-rate": 0.01621622,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "random_effect",
+              "choices": [
+                {
+                  "kind": "gold",
+                  "amount": 100
+                },
+                {
+                  "kind": "resource",
+                  "resource": "ruby",
+                  "amount": 1
+                },
+                {
+                  "kind": "buff",
+                  "stat": "power",
+                  "value": 20,
+                  "duration": 15
+                },
+                {
+                  "kind": "debuff",
+                  "stat": "power",
+                  "value": -10,
+                  "duration": 10,
+                  "target": "self"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_07_01",
+          "name": "Lucky Clover",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Increase luck for the next reward.",
+          "image-url": "/static/consumbales/07_01_lucky-clover.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "luck",
+              "value": 20,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "id": "item_07_02",
+          "name": "Golden Horseshoe",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Improve the chance of a bonus drop.",
+          "image-url": "/static/consumbales/07_02_golden-horseshoe.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "luck",
+              "value": 25,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "id": "item_07_03",
+          "name": "Orb Topped Staff",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Focus magic to boost spell power.",
+          "image-url": "/static/consumbales/07_03_orb-topped-staff.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 30,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "id": "item_07_04",
+          "name": "Ancient Golden Key",
+          "type": "consumable",
+          "coin-price": 8000,
+          "description": "Opens a sealed treasure cache.",
+          "image-url": "/static/consumbales/07_04_ancient-golden-key.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "random_gold",
+              "min": 200,
+              "max": 600
+            },
+            {
+              "kind": "resource",
+              "resource": "ruby",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "item_07_06",
+          "name": "Winged Sapphire Crest",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Boost defence and aerial movement.",
+          "image-url": "/static/consumbales/07_06_winged-sapphire-crest.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "defense",
+              "value": 20,
+              "duration": 20
+            },
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 20,
+              "duration": 20
+            }
+          ]
+        },
+        {
+          "id": "item_07_08",
+          "name": "Arcane Blue Gem",
+          "type": "consumable",
+          "coin-price": 1800,
+          "description": "Upgrade a magical item.",
+          "image-url": "/static/consumbales/07_08_arcane-blue-gem.png",
+          "rare-level": "epic",
+          "level": 1,
+          "spawn-rate": 0.00285714,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "upgrade_random_item",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "item_07_09",
+          "name": "Cosmic Ring",
+          "type": "consumable",
+          "coin-price": 8000,
+          "description": "Create a brief gravity field.",
+          "image-url": "/static/consumbales/07_09_cosmic-ring.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "defense",
+              "value": 30,
+              "duration": 30
+            },
+            {
+              "kind": "buff",
+              "stat": "power",
+              "value": 20,
+              "duration": 30
+            }
+          ]
+        },
+        {
+          "id": "item_07_10",
+          "name": "Spiral Portal",
+          "type": "consumable",
+          "coin-price": 8000,
+          "description": "Open a gateway to a nearby area.",
+          "image-url": "/static/consumbales/07_10_spiral-portal.png",
+          "rare-level": "legendary",
+          "level": 1,
+          "spawn-rate": 0.00210526,
+          "spawn-weight": 1,
+          "upgraded-image-url": null,
+          "upgrade-rarity": null,
+          "effects": [
+            {
+              "kind": "buff",
+              "stat": "speed",
+              "value": 60,
+              "duration": 30
+            }
+          ]
+        }
+      ]
+    },
+    "inventory": [],
+    "listings": [],
+    "trades": [],
+    "auctions": [],
+    "wishlists": {},
+    "players": {}
+  },
   "site_settings": {
     "theme": "black-qled",
     "appAvatarUrl": "",
@@ -3432,7 +5842,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-27T05:59:10.145Z"
+    "snapshotAt": "2026-12-27T06:02:11.621Z"
   },
   "leaderboard": [
     {
