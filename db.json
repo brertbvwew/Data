@@ -305,8 +305,8 @@
         "profileArt": null
       },
       "cratesOpened": 0,
-      "lastLoginAt": "2026-12-17T09:59:03.517Z",
-      "lastActiveAt": "2026-12-17T09:59:03.517Z",
+      "lastLoginAt": "2026-12-26T18:31:27.517Z",
+      "lastActiveAt": "2026-12-26T18:31:27.517Z",
       "botLoginKeyHash": "f2cc7db3e002aed9d824cae5379511ccce53d2606140afe7fb15644dcb1e6023",
       "botLoginKeyExpiresAt": "2026-12-01T23:58:34.754Z",
       "banExpiresAt": null,
@@ -1357,9 +1357,9 @@
         "frame": null,
         "profileArt": null
       },
-      "lastActiveAt": "2026-12-15T11:56:17.018Z",
+      "lastActiveAt": "2026-12-26T18:43:35.453Z",
       "cratesOpened": 0,
-      "lastLoginAt": "2026-12-15T11:56:17.018Z"
+      "lastLoginAt": "2026-12-26T18:43:35.453Z"
     },
     {
       "id": "aecc0672-e4c2-4314-8974-dc46ee8f432f",
@@ -3247,7 +3247,7 @@
     "jackpot": 0,
     "drawNumber": 2,
     "lastWinner": "匚尺乇卂ㄒㄖ尺",
-    "lastDrawAt": "2026-12-26T00:00:40.824Z",
+    "lastDrawAt": "2026-12-27T00:00:49.020Z",
     "lastDraw": {
       "drawNumber": 1,
       "winner": "匚尺乇卂ㄒㄖ尺",
@@ -3431,7 +3431,7 @@
     "totalCoins": 79004,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-26T13:57:18.018Z"
+    "snapshotAt": "2026-12-27T00:57:17.480Z"
   },
   "leaderboard": [
     {
