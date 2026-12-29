@@ -1403,21 +1403,7 @@
       "cratesOpened": 0
     }
   ],
-  "transactions": [
-    {
-      "txId": "51ebf193-c304-47f2-855c-c11d4197f35b",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "CREDIT",
-      "currency": "coins",
-      "amount": 100,
-      "reason": "Daily Streak Bonus (Day 1)",
-      "referenceId": null,
-      "balanceBefore": 339,
-      "balanceAfter": 439,
-      "createdAt": "2026-12-27T17:09:18.835Z",
-      "recordedAt": "2026-12-27T17:09:18.838Z"
-    }
-  ],
+  "transactions": [],
   "coin_orders": [
     {
       "id": "COIN-F4378BF7",
@@ -1497,15 +1483,7 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [
-    {
-      "type": "daily_bonus",
-      "username": "1",
-      "coins": 100,
-      "streak": 1,
-      "ts": "2026-12-27T17:09:18.844Z"
-    }
-  ],
+  "activity_logs": [],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3270,7 +3248,7 @@
     "jackpot": 0,
     "drawNumber": 2,
     "lastWinner": "匚尺乇卂ㄒㄖ尺",
-    "lastDrawAt": "2026-12-28T00:00:46.039Z",
+    "lastDrawAt": "2026-12-29T00:00:46.817Z",
     "lastDraw": {
       "drawNumber": 1,
       "winner": "匚尺乇卂ㄒㄖ尺",
@@ -5864,7 +5842,7 @@
     "totalCoins": 79104,
     "lastReset": null,
     "lastWinner": null,
-    "snapshotAt": "2026-12-28T15:32:47.572Z"
+    "snapshotAt": "2026-12-29T02:32:47.187Z"
   },
   "leaderboard": [
     {
