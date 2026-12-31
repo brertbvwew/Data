@@ -150,11 +150,51 @@
       "last_ad_watched_at": null,
       "password": "Inca!26268",
       "createdAt": "2026-12-31T07:05:56.797Z"
+    },
+    {
+      "id": "a9fa0be0-dda2-4912-9c9a-2b40b98c7045",
+      "name": "Diehene",
+      "username": "demo",
+      "email": "dhdhd@gmail.com",
+      "role": "user",
+      "approved": false,
+      "broker": "",
+      "brokerServer": "",
+      "brokerUsername": "",
+      "brokerPassword": "",
+      "brokerAccountType": "live",
+      "terminalName": "",
+      "botScheduleDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "linking_code": null,
+      "code_expires_at": null,
+      "code_used": false,
+      "device_token": null,
+      "ads_watched": 0,
+      "bot_access_expires_at": null,
+      "bot_access_started_at": null,
+      "last_ad_watched_at": null,
+      "password": "1234567",
+      "createdAt": "2026-12-31T15:31:39.717Z"
     }
   ],
-  "payments": [],
+  "payments": [
+    {
+      "id": "f6ebcfb5-1348-445e-a6c0-383b585814f7",
+      "userId": "a9fa0be0-dda2-4912-9c9a-2b40b98c7045",
+      "plan": "weekly",
+      "reference": "R25-TABRGL",
+      "status": "awaiting_verification",
+      "submittedAt": "2026-12-31T15:31:48.096Z"
+    }
+  ],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-31T07:05:56.797Z"
+    "updatedAt": "2026-12-31T15:31:48.096Z"
   }
 }
