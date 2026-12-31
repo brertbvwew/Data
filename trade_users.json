@@ -119,11 +119,42 @@
       "last_ad_watched_at": null,
       "password": "Joshua256$",
       "createdAt": "2026-12-23T13:41:01.849Z"
+    },
+    {
+      "id": "317e5190-9cf7-4397-8d26-6f507885b59a",
+      "name": "Carlos",
+      "username": "valheid",
+      "email": "maverick1346@gmail.com",
+      "role": "user",
+      "approved": false,
+      "broker": "",
+      "brokerServer": "",
+      "brokerUsername": "",
+      "brokerPassword": "",
+      "brokerAccountType": "live",
+      "terminalName": "",
+      "botScheduleDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "linking_code": null,
+      "code_expires_at": null,
+      "code_used": false,
+      "device_token": null,
+      "ads_watched": 0,
+      "bot_access_expires_at": null,
+      "bot_access_started_at": null,
+      "last_ad_watched_at": null,
+      "password": "Inca!26268",
+      "createdAt": "2026-12-31T07:05:56.797Z"
     }
   ],
   "payments": [],
   "_backup": {
     "version": 1,
-    "updatedAt": "2026-12-30T06:49:50.185Z"
+    "updatedAt": "2026-12-31T07:05:56.797Z"
   }
 }
