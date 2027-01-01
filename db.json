@@ -39,8 +39,8 @@
       },
       "cratesOpened": 0,
       "lastCoinPurchaseAt": "2026-10-08T12:27:31.647Z",
-      "lastActiveAt": "2026-12-31T13:39:33.200Z",
-      "lastLoginAt": "2026-12-17T09:59:30.760Z",
+      "lastActiveAt": "2027-01-01T07:16:55.860Z",
+      "lastLoginAt": "2027-01-01T07:16:55.860Z",
       "betaTestingOptInAt": "2026-11-06T13:45:56.444Z",
       "betaTestingOptIn": true,
       "updatedAt": "2026-11-06T13:45:56.444Z"
@@ -54,7 +54,7 @@
       "role": "user",
       "referralCode": "KAAB-9TVEA",
       "transferHash": "9DDVA1O",
-      "coins": 4500,
+      "coins": 0,
       "tickets": 0,
       "totalReferrals": 0,
       "monthlyReferrals": 0,
@@ -96,7 +96,7 @@
       "role": "user",
       "referralCode": "ALPH-3YKG9",
       "transferHash": "7PQK2HD",
-      "coins": 9008,
+      "coins": 0,
       "tickets": 0,
       "totalReferrals": 0,
       "monthlyReferrals": 0,
@@ -176,7 +176,7 @@
       "role": "user",
       "referralCode": "匚尺乇卂-U3JA6",
       "transferHash": "QT4M6UG",
-      "coins": 53415,
+      "coins": 0,
       "tickets": 0,
       "totalReferrals": 4,
       "monthlyReferrals": 0,
@@ -271,11 +271,11 @@
       "username": "1",
       "email": "1@gmail.com",
       "password": null,
-      "passwordHash": "scrypt$16384$8$1$XWsMmVwl7AQIGYE2o16LNQ==$lVnJi4CYdzQavM3T3h88W5bFcMTx/4A+cbtLeQLUYvl1IrTfiVQjMvcLZUrF8+X995IzUYMQYQhL8cpDX8gd8Q==",
+      "passwordHash": "scrypt$16384$8$1$mC50TZ4xp8SSbysFzBNT2Q==$haelO/+ZHypc5WYlRRUke5Q8dpgdGHRnXGaIN81h9wRUrN2W2a+PVUC1QvOhH3H+EWUlOmTrbNZ5dnoXOZokNQ==",
       "role": "user",
       "referralCode": "1-GI1UX",
       "transferHash": "D0ASA08",
-      "coins": 439,
+      "coins": 63,
       "tickets": 0,
       "totalReferrals": 0,
       "monthlyReferrals": 0,
@@ -289,12 +289,12 @@
       "currentStreak": 1,
       "longestStreak": 5,
       "lastClaimDate": null,
-      "gamesPlayed": 263,
+      "gamesPlayed": 268,
       "gamesWon": 89,
-      "lifetimeCoinsEarned": 181644,
-      "lifetimeCoinsSpent": 69405,
+      "lifetimeCoinsEarned": 182518,
+      "lifetimeCoinsSpent": 70655,
       "level": 4,
-      "xp": 3307,
+      "xp": 3407,
       "rewardCoins": 1370,
       "cosmetics": {
         "frames": [],
@@ -305,12 +305,16 @@
         "profileArt": null
       },
       "cratesOpened": 0,
-      "lastLoginAt": "2026-12-27T17:05:39.185Z",
-      "lastActiveAt": "2026-12-27T17:05:39.185Z",
+      "lastLoginAt": "2027-01-01T06:41:08.765Z",
+      "lastActiveAt": "2027-01-01T06:41:08.765Z",
       "botLoginKeyHash": "f8dd5a5ded86a874fe2b807fb2c4f668cf1f7d5c683715c0e301f07b09e2c8eb",
       "botLoginKeyExpiresAt": "2026-12-28T00:33:18.300Z",
       "banExpiresAt": null,
-      "bannedBy": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772"
+      "bannedBy": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "passwordUpdatedAt": "2027-01-01T06:40:53.056Z",
+      "dismissedAnnouncementIds": [
+        "c42be702-2db2-4120-9a18-13262ca1c600"
+      ]
     },
     {
       "id": "f3276275-7884-4cad-9771-2b5a41a1c868",
@@ -443,7 +447,7 @@
       "role": "user",
       "referralCode": "K4Ý-DMC7V",
       "transferHash": "P012JNP",
-      "coins": 4760,
+      "coins": 0,
       "tickets": 0,
       "totalReferrals": 0,
       "monthlyReferrals": 0,
@@ -911,7 +915,7 @@
       "role": "user",
       "referralCode": "FW_S-226UI",
       "transferHash": "UYGY1GP",
-      "coins": 2000,
+      "coins": 0,
       "tickets": 0,
       "totalReferrals": 0,
       "monthlyReferrals": 0,
@@ -1120,7 +1124,7 @@
       "role": "user",
       "referralCode": "MOET-5JP61",
       "transferHash": "SNEE68Y",
-      "coins": 4300,
+      "coins": 0,
       "tickets": 0,
       "totalReferrals": 0,
       "monthlyReferrals": 0,
@@ -1403,7 +1407,125 @@
       "cratesOpened": 0
     }
   ],
-  "transactions": [],
+  "transactions": [
+    {
+      "txId": "bde977d6-a7ab-4549-9577-c70a024d6611",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "CREDIT",
+      "currency": "coins",
+      "amount": 100,
+      "reason": "Daily Streak Bonus (Day 1)",
+      "referenceId": null,
+      "balanceBefore": 439,
+      "balanceAfter": 539,
+      "createdAt": "2027-01-01T06:42:26.458Z",
+      "recordedAt": "2027-01-01T06:42:26.461Z"
+    },
+    {
+      "txId": "arcade_a1c50954-9f7a-4a2e-bd52-d2f4cc03b772_crate_1798785937704_32ceb1e5",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "CREDIT",
+      "currency": "coins",
+      "amount": 150,
+      "reason": "Arcade: Mystery Crate",
+      "referenceId": "arcade_crate",
+      "balanceBefore": 539,
+      "balanceAfter": 689,
+      "createdAt": "2027-01-01T06:45:37.757Z",
+      "recordedAt": "2027-01-01T06:45:37.760Z"
+    },
+    {
+      "txId": "arcade_a1c50954-9f7a-4a2e-bd52-d2f4cc03b772_spin_1798785953880_20bba64f",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "CREDIT",
+      "currency": "coins",
+      "amount": 250,
+      "reason": "Arcade: Lucky Spin",
+      "referenceId": "arcade_spin",
+      "balanceBefore": 689,
+      "balanceAfter": 939,
+      "createdAt": "2027-01-01T06:45:53.958Z",
+      "recordedAt": "2027-01-01T06:45:53.961Z"
+    },
+    {
+      "txId": "arcade_a1c50954-9f7a-4a2e-bd52-d2f4cc03b772_scratch_1798785967951_b2aa700c",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "CREDIT",
+      "currency": "coins",
+      "amount": 374,
+      "reason": "Arcade: Scratch Card",
+      "referenceId": "arcade_scratch",
+      "balanceBefore": 939,
+      "balanceAfter": 1313,
+      "createdAt": "2027-01-01T06:46:07.965Z",
+      "recordedAt": "2027-01-01T06:46:07.968Z"
+    },
+    {
+      "txId": "cc0b9f91-1fc3-4774-9385-c280c5836686",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "DEBIT",
+      "currency": "coins",
+      "amount": 250,
+      "reason": "Casino wager",
+      "referenceId": null,
+      "balanceBefore": 1313,
+      "balanceAfter": 1063,
+      "createdAt": "2027-01-01T06:47:56.653Z",
+      "recordedAt": "2027-01-01T06:47:56.655Z"
+    },
+    {
+      "txId": "edd9396f-9a2b-44ca-9fa0-ae368b630caf",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "DEBIT",
+      "currency": "coins",
+      "amount": 250,
+      "reason": "Casino wager",
+      "referenceId": null,
+      "balanceBefore": 1063,
+      "balanceAfter": 813,
+      "createdAt": "2027-01-01T06:48:09.917Z",
+      "recordedAt": "2027-01-01T06:48:09.952Z"
+    },
+    {
+      "txId": "91797f3b-d099-419a-aae1-09f909803791",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "DEBIT",
+      "currency": "coins",
+      "amount": 250,
+      "reason": "Casino wager",
+      "referenceId": null,
+      "balanceBefore": 813,
+      "balanceAfter": 563,
+      "createdAt": "2027-01-01T06:48:15.650Z",
+      "recordedAt": "2027-01-01T06:48:15.653Z"
+    },
+    {
+      "txId": "e6466aee-e3db-4703-9bef-a107c681081b",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "DEBIT",
+      "currency": "coins",
+      "amount": 250,
+      "reason": "Casino wager",
+      "referenceId": null,
+      "balanceBefore": 563,
+      "balanceAfter": 313,
+      "createdAt": "2027-01-01T06:48:22.361Z",
+      "recordedAt": "2027-01-01T06:48:22.366Z"
+    },
+    {
+      "txId": "bdf9e7cb-3a97-47c8-a08c-352b10f1be3e",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "type": "DEBIT",
+      "currency": "coins",
+      "amount": 250,
+      "reason": "Casino wager",
+      "referenceId": null,
+      "balanceBefore": 313,
+      "balanceAfter": 63,
+      "createdAt": "2027-01-01T06:48:31.183Z",
+      "recordedAt": "2027-01-01T06:48:31.253Z"
+    }
+  ],
   "coin_orders": [
     {
       "id": "COIN-F4378BF7",
@@ -1498,7 +1620,135 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [],
+  "activity_logs": [
+    {
+      "type": "device_link_code_created",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "ts": "2027-01-01T06:41:44.655Z"
+    },
+    {
+      "type": "device_linked",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "ip": "::1",
+      "ts": "2027-01-01T06:42:07.869Z"
+    },
+    {
+      "type": "daily_bonus",
+      "username": "1",
+      "coins": 100,
+      "streak": 1,
+      "ts": "2027-01-01T06:42:26.555Z"
+    },
+    {
+      "type": "arcade_claim",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "game": "Mystery Crate",
+      "coins": 150,
+      "tier": "common",
+      "ts": "2027-01-01T06:45:37.856Z"
+    },
+    {
+      "type": "arcade_claim",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "game": "Lucky Spin",
+      "coins": 250,
+      "tier": "sector_3",
+      "ts": "2027-01-01T06:45:54.060Z"
+    },
+    {
+      "type": "arcade_claim",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "game": "Scratch Card",
+      "coins": 374,
+      "tier": "rare",
+      "ts": "2027-01-01T06:46:08.061Z"
+    },
+    {
+      "type": "casino_slots",
+      "username": "1",
+      "action": "spin",
+      "bet": 250,
+      "isWin": false,
+      "payout": 0,
+      "multiplier": 0,
+      "symbols": [
+        "LEMON",
+        "GRAPE",
+        "SEVEN"
+      ],
+      "winType": null,
+      "ts": "2027-01-01T06:47:56.963Z"
+    },
+    {
+      "type": "casino_slots",
+      "username": "1",
+      "action": "spin",
+      "bet": 250,
+      "isWin": false,
+      "payout": 0,
+      "multiplier": 0,
+      "symbols": [
+        "CLOVER",
+        "SEVEN",
+        "BELL"
+      ],
+      "winType": null,
+      "ts": "2027-01-01T06:48:10.355Z"
+    },
+    {
+      "type": "casino_slots",
+      "username": "1",
+      "action": "spin",
+      "bet": 250,
+      "isWin": false,
+      "payout": 0,
+      "multiplier": 0,
+      "symbols": [
+        "GRAPE",
+        "DIAMOND",
+        "CLOVER"
+      ],
+      "winType": null,
+      "ts": "2027-01-01T06:48:16.058Z"
+    },
+    {
+      "type": "casino_slots",
+      "username": "1",
+      "action": "spin",
+      "bet": 250,
+      "isWin": false,
+      "payout": 0,
+      "multiplier": 0,
+      "symbols": [
+        "DIAMOND",
+        "ORANGE",
+        "GRAPE"
+      ],
+      "winType": null,
+      "ts": "2027-01-01T06:48:22.765Z"
+    },
+    {
+      "type": "casino_slots",
+      "username": "1",
+      "action": "spin",
+      "bet": 250,
+      "isWin": false,
+      "payout": 0,
+      "multiplier": 0,
+      "symbols": [
+        "BELL",
+        "CLOVER",
+        "CROWN"
+      ],
+      "winType": null,
+      "ts": "2027-01-01T06:48:31.564Z"
+    }
+  ],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3025,10 +3275,10 @@
     {
       "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
       "challengeId": "chal_play3",
-      "progress": 257,
+      "progress": 262,
       "completed": true,
       "claimed": true,
-      "updatedAt": "2026-11-06T17:58:01.749Z",
+      "updatedAt": "2027-01-01T06:48:31.360Z",
       "claimedAt": "2026-10-06T19:31:46.297Z"
     },
     {
@@ -3206,8 +3456,8 @@
     {
       "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
       "streak": 1,
-      "lastClaimDate": "2026-12-27",
-      "lastClaimAt": "2026-12-27T17:09:18.814Z"
+      "lastClaimDate": "2027-01-01",
+      "lastClaimAt": "2027-01-01T06:42:26.398Z"
     },
     {
       "userId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
@@ -3246,8 +3496,30 @@
       "lastClaimAt": "2026-11-22T14:15:51.122Z"
     }
   ],
-  "arcade_state": [],
-  "ad_reward_sessions": [],
+  "arcade_state": [
+    {
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "dayKey": "2027-01-01",
+      "earnedToday": 774,
+      "lastClaims": {
+        "crate": "2027-01-01T06:45:37.704Z",
+        "spin": "2027-01-01T06:45:53.880Z",
+        "scratch": "2027-01-01T06:46:07.951Z"
+      },
+      "updatedAt": "2027-01-01T06:46:07.951Z"
+    }
+  ],
+  "ad_reward_sessions": [
+    {
+      "id": "ads_f4dba790-a1cb-4bce-8b2d-854e9f5398d0",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "rewardCoins": 100,
+      "status": "pending",
+      "createdAt": "2027-01-01T06:42:16.365Z",
+      "expiresAt": "2027-01-01T06:52:16.365Z"
+    }
+  ],
   "ad_reward_claims": [],
   "social_program_submissions": [],
   "service_ratings": [
@@ -3425,6 +3697,21 @@
       "checkoutUrl": "https://pay.yoco.com/ol-orders?amount=300.00&currency=ZAR&reference=ORDER-1042&email=demo%40gmail.com",
       "status": "pending",
       "createdAt": "2026-12-17T10:37:53.438Z"
+    },
+    {
+      "id": "reseller_payment_7684116a-8311-44c1-918c-5c88641ad8a3",
+      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
+      "username": "1",
+      "resellerEmail": "1@gmail.com",
+      "productId": "tiktok",
+      "productName": "TikTok Package",
+      "reference": "Yest",
+      "amountCents": 30000,
+      "commissionCents": 2500,
+      "sharePath": "/resellers?reseller=a1c50954-9f7a-4a2e-bd52-d2f4cc03b772&product=tiktok&reference=Yest&payment=reseller_payment_7684116a-8311-44c1-918c-5c88641ad8a3",
+      "checkoutUrl": "https://pay.yoco.com/ol-orders?amount=300.00&currency=ZAR&reference=Yest&email=1%40gmail.com",
+      "status": "pending",
+      "createdAt": "2027-01-01T06:49:09.417Z"
     }
   ],
   "reseller_withdrawals": [],
@@ -5889,7 +6176,7 @@
   "event_stats": {
     "totalUsers": 33,
     "totalTickets": 0,
-    "totalCoins": 79104,
+    "totalCoins": 745,
     "lastReset": "2027-01-01T00:00:22.154Z",
     "lastWinner": {
       "month": "2027-01",
@@ -5900,7 +6187,7 @@
       "coins": 100,
       "crownedAt": "2027-01-01T00:00:22.154Z"
     },
-    "snapshotAt": "2027-01-01T06:21:17.504Z"
+    "snapshotAt": "2027-01-01T07:17:09.186Z"
   },
   "leaderboard": [
     {
