@@ -16,7 +16,7 @@
       "hasRedeemedReferral": false,
       "totalSpins": 0,
       "lastSpinAt": null,
-      "trophies": 0,
+      "trophies": 1,
       "banned": false,
       "createdAt": "2026-10-02T07:47:19.896Z",
       "currentStreak": 1,
@@ -39,7 +39,7 @@
       },
       "cratesOpened": 0,
       "lastCoinPurchaseAt": "2026-10-08T12:27:31.647Z",
-      "lastActiveAt": "2026-12-27T06:33:35.073Z",
+      "lastActiveAt": "2026-12-31T13:39:33.200Z",
       "lastLoginAt": "2026-12-17T09:59:30.760Z",
       "betaTestingOptInAt": "2026-11-06T13:45:56.444Z",
       "betaTestingOptIn": true,
@@ -1480,6 +1480,21 @@
       "buyCoinsUsed": 0,
       "status": "pending",
       "createdAt": "2026-12-15T12:15:00.400Z"
+    },
+    {
+      "id": "COIN-6E753C1F",
+      "reference": "CR-ADMIN-COIN-6E753C1F-50000",
+      "userId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
+      "username": "admin",
+      "email": "admin@cryptalis.com",
+      "coins": 50000,
+      "baseAmount": 12,
+      "discountAmount": 0,
+      "amount": 12,
+      "currency": "ZAR",
+      "buyCoinsUsed": 0,
+      "status": "pending",
+      "createdAt": "2026-12-31T13:39:35.963Z"
     }
   ],
   "withdrawal_requests": [],
@@ -3250,7 +3265,7 @@
     "jackpot": 0,
     "drawNumber": 2,
     "lastWinner": "匚尺乇卂ㄒㄖ尺",
-    "lastDrawAt": "2026-12-30T00:00:50.044Z",
+    "lastDrawAt": "2027-01-01T00:00:19.272Z",
     "lastDraw": {
       "drawNumber": 1,
       "winner": "匚尺乇卂ㄒㄖ尺",
@@ -3263,9 +3278,41 @@
     "status": "open",
     "results": []
   },
-  "settings": {},
-  "hall_of_fame": [],
-  "announcements": [],
+  "settings": {
+    "lastReset": "2027-01-01T00:00:22.154Z",
+    "lastWinner": {
+      "month": "2027-01",
+      "userId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
+      "username": "admin",
+      "monthlyReferrals": 0,
+      "tickets": 0,
+      "coins": 100,
+      "crownedAt": "2027-01-01T00:00:22.154Z"
+    }
+  },
+  "hall_of_fame": [
+    {
+      "month": "2027-01",
+      "userId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
+      "username": "admin",
+      "monthlyReferrals": 0,
+      "tickets": 0,
+      "coins": 100,
+      "crownedAt": "2027-01-01T00:00:22.154Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "c42be702-2db2-4120-9a18-13262ca1c600",
+      "title": "2027-01 Champion: admin",
+      "body": "Congratulations to **admin** for winning 2027-01 with 0 referrals and 0 tickets. A new race begins  good luck to all!",
+      "type": "winner",
+      "active": true,
+      "expiresAt": null,
+      "createdAt": "2027-01-01T00:00:22.154Z",
+      "createdBy": "system"
+    }
+  ],
   "event_settings": {
     "ticketPurchasesEnabled": false,
     "giveawaySpinEnabled": false,
@@ -5842,9 +5889,17 @@
     "totalUsers": 33,
     "totalTickets": 0,
     "totalCoins": 79104,
-    "lastReset": null,
-    "lastWinner": null,
-    "snapshotAt": "2026-12-31T13:39:21.670Z"
+    "lastReset": "2027-01-01T00:00:22.154Z",
+    "lastWinner": {
+      "month": "2027-01",
+      "userId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
+      "username": "admin",
+      "monthlyReferrals": 0,
+      "tickets": 0,
+      "coins": 100,
+      "crownedAt": "2027-01-01T00:00:22.154Z"
+    },
+    "snapshotAt": "2027-01-01T00:00:25.404Z"
   },
   "leaderboard": [
     {
@@ -5853,7 +5908,7 @@
       "monthlyReferrals": 0,
       "totalReferrals": 0,
       "tickets": 0,
-      "trophies": 0
+      "trophies": 1
     },
     {
       "rank": 2,
@@ -7309,6 +7364,22 @@
       "userId": "aecc0672-e4c2-4314-8974-dc46ee8f432f",
       "username": "Expert27",
       "referredBy": null
+    },
+    {
+      "id": "monthly_reset_1798761624176",
+      "type": "monthly_reset",
+      "timestamp": "2027-01-01T00:00:24.176Z",
+      "month": "2027-01",
+      "winner": {
+        "month": "2027-01",
+        "userId": "afdd6b55-1597-4a45-86f7-1579c8325dc8",
+        "username": "admin",
+        "monthlyReferrals": 0,
+        "tickets": 0,
+        "coins": 100,
+        "crownedAt": "2027-01-01T00:00:22.154Z"
+      },
+      "totalUsers": 33
     }
   ]
 }
