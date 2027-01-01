@@ -3246,6 +3246,7 @@
       "lastClaimAt": "2026-11-22T14:15:51.122Z"
     }
   ],
+  "arcade_state": [],
   "ad_reward_sessions": [],
   "ad_reward_claims": [],
   "social_program_submissions": [],
@@ -5899,7 +5900,7 @@
       "coins": 100,
       "crownedAt": "2027-01-01T00:00:22.154Z"
     },
-    "snapshotAt": "2027-01-01T04:48:42.937Z"
+    "snapshotAt": "2027-01-01T06:21:17.504Z"
   },
   "leaderboard": [
     {
