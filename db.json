@@ -1407,125 +1407,7 @@
       "cratesOpened": 0
     }
   ],
-  "transactions": [
-    {
-      "txId": "bde977d6-a7ab-4549-9577-c70a024d6611",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "CREDIT",
-      "currency": "coins",
-      "amount": 100,
-      "reason": "Daily Streak Bonus (Day 1)",
-      "referenceId": null,
-      "balanceBefore": 439,
-      "balanceAfter": 539,
-      "createdAt": "2027-01-01T06:42:26.458Z",
-      "recordedAt": "2027-01-01T06:42:26.461Z"
-    },
-    {
-      "txId": "arcade_a1c50954-9f7a-4a2e-bd52-d2f4cc03b772_crate_1798785937704_32ceb1e5",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "CREDIT",
-      "currency": "coins",
-      "amount": 150,
-      "reason": "Arcade: Mystery Crate",
-      "referenceId": "arcade_crate",
-      "balanceBefore": 539,
-      "balanceAfter": 689,
-      "createdAt": "2027-01-01T06:45:37.757Z",
-      "recordedAt": "2027-01-01T06:45:37.760Z"
-    },
-    {
-      "txId": "arcade_a1c50954-9f7a-4a2e-bd52-d2f4cc03b772_spin_1798785953880_20bba64f",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "CREDIT",
-      "currency": "coins",
-      "amount": 250,
-      "reason": "Arcade: Lucky Spin",
-      "referenceId": "arcade_spin",
-      "balanceBefore": 689,
-      "balanceAfter": 939,
-      "createdAt": "2027-01-01T06:45:53.958Z",
-      "recordedAt": "2027-01-01T06:45:53.961Z"
-    },
-    {
-      "txId": "arcade_a1c50954-9f7a-4a2e-bd52-d2f4cc03b772_scratch_1798785967951_b2aa700c",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "CREDIT",
-      "currency": "coins",
-      "amount": 374,
-      "reason": "Arcade: Scratch Card",
-      "referenceId": "arcade_scratch",
-      "balanceBefore": 939,
-      "balanceAfter": 1313,
-      "createdAt": "2027-01-01T06:46:07.965Z",
-      "recordedAt": "2027-01-01T06:46:07.968Z"
-    },
-    {
-      "txId": "cc0b9f91-1fc3-4774-9385-c280c5836686",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "DEBIT",
-      "currency": "coins",
-      "amount": 250,
-      "reason": "Casino wager",
-      "referenceId": null,
-      "balanceBefore": 1313,
-      "balanceAfter": 1063,
-      "createdAt": "2027-01-01T06:47:56.653Z",
-      "recordedAt": "2027-01-01T06:47:56.655Z"
-    },
-    {
-      "txId": "edd9396f-9a2b-44ca-9fa0-ae368b630caf",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "DEBIT",
-      "currency": "coins",
-      "amount": 250,
-      "reason": "Casino wager",
-      "referenceId": null,
-      "balanceBefore": 1063,
-      "balanceAfter": 813,
-      "createdAt": "2027-01-01T06:48:09.917Z",
-      "recordedAt": "2027-01-01T06:48:09.952Z"
-    },
-    {
-      "txId": "91797f3b-d099-419a-aae1-09f909803791",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "DEBIT",
-      "currency": "coins",
-      "amount": 250,
-      "reason": "Casino wager",
-      "referenceId": null,
-      "balanceBefore": 813,
-      "balanceAfter": 563,
-      "createdAt": "2027-01-01T06:48:15.650Z",
-      "recordedAt": "2027-01-01T06:48:15.653Z"
-    },
-    {
-      "txId": "e6466aee-e3db-4703-9bef-a107c681081b",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "DEBIT",
-      "currency": "coins",
-      "amount": 250,
-      "reason": "Casino wager",
-      "referenceId": null,
-      "balanceBefore": 563,
-      "balanceAfter": 313,
-      "createdAt": "2027-01-01T06:48:22.361Z",
-      "recordedAt": "2027-01-01T06:48:22.366Z"
-    },
-    {
-      "txId": "bdf9e7cb-3a97-47c8-a08c-352b10f1be3e",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "type": "DEBIT",
-      "currency": "coins",
-      "amount": 250,
-      "reason": "Casino wager",
-      "referenceId": null,
-      "balanceBefore": 313,
-      "balanceAfter": 63,
-      "createdAt": "2027-01-01T06:48:31.183Z",
-      "recordedAt": "2027-01-01T06:48:31.253Z"
-    }
-  ],
+  "transactions": [],
   "coin_orders": [
     {
       "id": "COIN-F4378BF7",
@@ -1620,135 +1502,7 @@
     }
   ],
   "withdrawal_requests": [],
-  "activity_logs": [
-    {
-      "type": "device_link_code_created",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "username": "1",
-      "ts": "2027-01-01T06:41:44.655Z"
-    },
-    {
-      "type": "device_linked",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "username": "1",
-      "ip": "::1",
-      "ts": "2027-01-01T06:42:07.869Z"
-    },
-    {
-      "type": "daily_bonus",
-      "username": "1",
-      "coins": 100,
-      "streak": 1,
-      "ts": "2027-01-01T06:42:26.555Z"
-    },
-    {
-      "type": "arcade_claim",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "username": "1",
-      "game": "Mystery Crate",
-      "coins": 150,
-      "tier": "common",
-      "ts": "2027-01-01T06:45:37.856Z"
-    },
-    {
-      "type": "arcade_claim",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "username": "1",
-      "game": "Lucky Spin",
-      "coins": 250,
-      "tier": "sector_3",
-      "ts": "2027-01-01T06:45:54.060Z"
-    },
-    {
-      "type": "arcade_claim",
-      "userId": "a1c50954-9f7a-4a2e-bd52-d2f4cc03b772",
-      "username": "1",
-      "game": "Scratch Card",
-      "coins": 374,
-      "tier": "rare",
-      "ts": "2027-01-01T06:46:08.061Z"
-    },
-    {
-      "type": "casino_slots",
-      "username": "1",
-      "action": "spin",
-      "bet": 250,
-      "isWin": false,
-      "payout": 0,
-      "multiplier": 0,
-      "symbols": [
-        "LEMON",
-        "GRAPE",
-        "SEVEN"
-      ],
-      "winType": null,
-      "ts": "2027-01-01T06:47:56.963Z"
-    },
-    {
-      "type": "casino_slots",
-      "username": "1",
-      "action": "spin",
-      "bet": 250,
-      "isWin": false,
-      "payout": 0,
-      "multiplier": 0,
-      "symbols": [
-        "CLOVER",
-        "SEVEN",
-        "BELL"
-      ],
-      "winType": null,
-      "ts": "2027-01-01T06:48:10.355Z"
-    },
-    {
-      "type": "casino_slots",
-      "username": "1",
-      "action": "spin",
-      "bet": 250,
-      "isWin": false,
-      "payout": 0,
-      "multiplier": 0,
-      "symbols": [
-        "GRAPE",
-        "DIAMOND",
-        "CLOVER"
-      ],
-      "winType": null,
-      "ts": "2027-01-01T06:48:16.058Z"
-    },
-    {
-      "type": "casino_slots",
-      "username": "1",
-      "action": "spin",
-      "bet": 250,
-      "isWin": false,
-      "payout": 0,
-      "multiplier": 0,
-      "symbols": [
-        "DIAMOND",
-        "ORANGE",
-        "GRAPE"
-      ],
-      "winType": null,
-      "ts": "2027-01-01T06:48:22.765Z"
-    },
-    {
-      "type": "casino_slots",
-      "username": "1",
-      "action": "spin",
-      "bet": 250,
-      "isWin": false,
-      "payout": 0,
-      "multiplier": 0,
-      "symbols": [
-        "BELL",
-        "CLOVER",
-        "CROWN"
-      ],
-      "winType": null,
-      "ts": "2027-01-01T06:48:31.564Z"
-    }
-  ],
+  "activity_logs": [],
   "rewards": [
     {
       "id": "freefire-100",
@@ -3542,7 +3296,7 @@
     "jackpot": 0,
     "drawNumber": 2,
     "lastWinner": "匚尺乇卂ㄒㄖ尺",
-    "lastDrawAt": "2027-01-01T00:00:19.272Z",
+    "lastDrawAt": "2027-01-02T00:00:51.760Z",
     "lastDraw": {
       "drawNumber": 1,
       "winner": "匚尺乇卂ㄒㄖ尺",
@@ -6191,7 +5945,7 @@
       "coins": 100,
       "crownedAt": "2027-01-01T00:00:22.154Z"
     },
-    "snapshotAt": "2027-01-01T21:31:53.202Z"
+    "snapshotAt": "2027-01-02T08:31:53.221Z"
   },
   "leaderboard": [
     {
